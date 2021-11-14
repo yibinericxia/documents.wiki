@@ -1,3 +1,7 @@
+### Types
+
+* XSS
+
 ### Reference
 
-* ws
+* https://owasp.org
