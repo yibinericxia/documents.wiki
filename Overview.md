@@ -2,7 +2,7 @@
 
 ### Types
 
-* [XSS](../xss)
+* [XSS](xss)
 
 ### Tools
 * NMap
