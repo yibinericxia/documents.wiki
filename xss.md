@@ -1,0 +1,2 @@
+### Types
+* DOM based
