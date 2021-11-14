@@ -9,6 +9,7 @@
 ### Security
 * [Overview](overview)
 * [XSS](xss)
+* [CSRF](csrf)
 
 ### Frameworks
 * [Spring](spring)
