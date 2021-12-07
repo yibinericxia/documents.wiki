@@ -1,7 +1,7 @@
 ### Microservice
-* [Migration](migration)
-* [API](api)
-* [Test](test)
+* [Migration](microservice-migration)
+* [API](microservice-api)
+* [Test](microservice-test)
 
 ### Database
 * [Migration](database-migration)
