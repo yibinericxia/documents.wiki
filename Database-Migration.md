@@ -5,5 +5,5 @@
 > * sequence.nextval -> nextval('sequence')
 
 2. Java
-* use setCharacterStream() instead of setClob()
-* use setBinaryStream() instead of setBClob()
+  * use setCharacterStream() instead of setClob()
+  * use setBinaryStream() instead of setBClob()
