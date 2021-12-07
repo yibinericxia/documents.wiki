@@ -4,8 +4,8 @@
 * [Test](test)
 
 ### Database
-* [Migration](migration)
-* [Test](test)
+* [Migration](db_migration)
+* [Test](db_test)
 
 ### CI/CD
 * [Flows](flows)
