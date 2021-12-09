@@ -12,6 +12,8 @@ Ideally each microservice should have its own database so that its database sche
 
 If the binary content is stored in database, it may be a good time to move it to the cloud blobs storage and store its URI in database.
 
+See more details in Database Migration[database-migration]
+
 ### Deployment consideration
 
 Good for both production deployment and local debugging. 
