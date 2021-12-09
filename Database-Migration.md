@@ -4,7 +4,7 @@
 > * nvl() -> coalesce()
 > * sequence.nextval -> nextval('sequence')
 
-2. Java PreparedStatement methods
+2. Java PreparedStatement & ResultSet methods
 > * use g(s)etCharacterStream() instead of g(s)etClob()
 > * use g(s)etBinaryStream() instead of g(s)etBClob()
 
