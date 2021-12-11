@@ -1,1 +1,1 @@
-Welcome to my personal documents wiki!
+Welcome to my documents wiki!
