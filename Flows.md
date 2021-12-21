@@ -56,5 +56,7 @@ Code coverage is a stage after code compilation to measure the code execution du
     </executions>
 </plugin>
 ```
+The metrics report is in target/site/jacoco/index.html.
+
 ### Github Actions
 
