@@ -1,13 +1,13 @@
 ### Code Coverage
 Code coverage is a stage after code compilation to measure the code execution during automatic testing. There are many software tools in this area. Jacoco is the good example for Java projects and the sample setting for a maven project is like this:
-
-\<plugin\>
->    \<groupId\>org.jacoco\</groupId\>
->    <artifactId>jacoco-maven-plugin</artifactId>
+```
+<plugin>
+    <groupId>org.jacoco</groupId>
+    <artifactId>jacoco-maven-plugin</artifactId>
     <version>{jacoco.version}</version>
     <configuration>
         <excludes>
-            <exclude>**/dir-name/**</exclude>
+            <exclude>**/dir-name/**</exclude
         </excludes>
     </configuration>
     <executions>
@@ -55,7 +55,6 @@ Code coverage is a stage after code compilation to measure the code execution du
         </execution>
     </executions>
 </plugin>
-
-
+```
 ### Github Actions
 
