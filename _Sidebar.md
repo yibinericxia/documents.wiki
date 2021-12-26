@@ -9,6 +9,7 @@
 
 ### CI/CD
 * [Jenkins](jenkins)
+* [Flux](flux)
 * [Flows](flows)
 
 ### Security
