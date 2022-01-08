@@ -1,6 +1,6 @@
 ### Secure cookies
 * JSESSIONID
-> Add the following in the your web application file web.xml
+> Add the following in the your web application file web.xml for Servlet 3.0 and above
 ```
 <session-config>
    <session-timeout>30</session-timeout>
