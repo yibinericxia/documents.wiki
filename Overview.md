@@ -1,6 +1,6 @@
 ### Secure cookies
 * JSESSIONID
-> Add the following in the your application file web.xml
+> Add the following in the your web application file web.xml
 ```
 <session-config>
    <session-timeout>30</session-timeout>
@@ -15,6 +15,15 @@
 ```
 cookie.setSecure(true);
 ```
+### Prevent stack traces
+> Add the following in the your web application file web.xml
+```
+<error-page>
+   <exception-type>java.lang.Throwable</exception-type>
+   <location>/path/error.js</location>
+</error-page>
+```
+> Do not expose stack trace info in your error message to the user
 
 ### OAuth2
 
