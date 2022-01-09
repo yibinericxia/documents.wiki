@@ -1,6 +1,7 @@
 ### Types
 1. Reflected XSS
-> * Input filtering is not enough, and it may introduce new vulnerabilities 
+> * Input filtering is not enough, and it may introduce new vulnerabilities
+> * Internal transformation
 > * Output encoding
 
 2. Stored XSS
