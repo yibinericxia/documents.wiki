@@ -1,2 +1,7 @@
 ### Types
-* DOM based
+* Reflected XSS
+* * filtering is not enough
+
+* Stored XSS
+
+* DOM based XSS
