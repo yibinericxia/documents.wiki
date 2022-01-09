@@ -1,6 +1,6 @@
 ### Types
 * Reflected XSS
-> filtering is not enough
+1. Filtering is not enough
 
 * Stored XSS
 
