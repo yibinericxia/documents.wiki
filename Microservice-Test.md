@@ -4,7 +4,7 @@
 
 ### Test Coverage
 
-Define properties for SonarQube & JaCoCo in the CI/CD property file or pom.xml:
+SonarQube & JaCoCo are common tools for Java projects and some related properties can be defined in the CI/CD property file or pom.xml for a maven project as below:
 ```
 <properties>
   <jacoco.version>0.8.7</jacoco.version>
@@ -14,3 +14,61 @@ Define properties for SonarQube & JaCoCo in the CI/CD property file or pom.xml:
   ...
 </properties>
 ```
+and plugins can be defined as follows:
+```
+<plugin>
+    <groupId>org.jacoco</groupId>
+    <artifactId>jacoco-maven-plugin</artifactId>
+    <version>{jacoco.version}</version>
+    <configuration>
+        <excludes>
+            <exclude>**/dir-name/**</exclude
+        </excludes>
+    </configuration>
+    <executions>
+        <execution>
+            <goals>
+                <goal>prepare-agent</goal>
+            </goals>
+        </execution>
+        <execution>
+            <id>report</id>
+            <phase>test</phase>
+            <goals>
+                <goal>report</goal>
+            </goals>
+        </execution>
+        <execution>
+            <id>check</id>
+            <goals>
+                <goal>check</goal>
+            </goals>
+            <configuration>
+                <rules>
+                    <rule>
+                        <element>BUNDLE</element>
+                        <limits>
+                            <limit>
+                                <counter>INSTRUCTION</counter>
+                                <value>COVEREDRATIO</value>
+                                <minimum>0.80</minimum>
+                            </limit>
+                        </limits>
+                    </rule>
+                    <rule>
+                        <element>PACKAGE</element>
+                        <limits>
+                            <limit>
+                                <counter>LINE</counter>
+                                <value>COVEREDRATIO</value>
+                                <minimum>0.50</minimum>
+                            </limit>
+                        </limits>
+                    </rule>
+                </rules>
+            </configuration>
+        </execution>
+    </executions>
+</plugin>
+```
+The metrics report is in target/site/jacoco/index.html.
