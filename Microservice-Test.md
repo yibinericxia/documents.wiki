@@ -4,7 +4,7 @@
 
 ### Test Coverage
 
-Use SonarQube & JaCoCo in pom.xml:
+Define properties for SonarQube & JaCoCo in the CI/CD property file or pom.xml:
 ```
 <properties>
   <jacoco.version>0.8.7</jacoco.version>
