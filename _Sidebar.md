@@ -2,6 +2,7 @@
 * [Migration](microservice-migration)
 * [API](microservice-api)
 * [Test](microservice-test)
+* [Deployment](microservice-deployment)
 
 ### Database
 * [Migration](database-migration)
