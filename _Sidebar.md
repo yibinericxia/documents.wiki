@@ -9,6 +9,7 @@
 * [Test](database-test)
 
 ### CI/CD
+* [Automation](automation)
 * [Jenkins](jenkins)
 * [Flux](flux)
 * [Flows](flows)
