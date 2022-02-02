@@ -1,5 +1,5 @@
 ### Secure cookies
-* JSESSIONID
+* JSESSIONID for Java platform
 > Add the following in the your web application file web.xml for Servlet 3.0 and above
 ```
 <session-config>
