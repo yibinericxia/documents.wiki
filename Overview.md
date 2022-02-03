@@ -15,7 +15,10 @@
 > Add the following right after ```Cookie cookie = new Cookie(...)```
 ```
 cookie.setSecure(true);
+cookie.setHttpOnly(true);
 ```
+Some servers, such as Tomcat 7.0 and above, the HttpOnly is enabled by default.
+
 ### Prevent stack traces
 > Add the following in the your web application file web.xml
 ```
