@@ -9,6 +9,7 @@
       <http-only>true</http-only>
       <secure>true</secure>
    </cookie-config>
+   <tracking-mode>COOKIE</tracking-mode>
 </session-config>
 ```
 * Cookie created at login
