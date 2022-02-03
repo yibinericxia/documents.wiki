@@ -1,6 +1,6 @@
 ### Secure cookies
 * JSESSIONID for Java platform
-> Add the following in the your web application file web.xml for Servlet 3.0 and above
+> Add the following in the your application file web.xml for Servlet 3.0 and above
 ```
 <session-config>
    <session-timeout>30</session-timeout>
@@ -21,11 +21,11 @@ cookie.setHttpOnly(true);
 Some servers, such as Tomcat 7.0 and above, the HttpOnly is enabled by default.
 
 ### Prevent stack traces
-> Add the following in the your web application file web.xml
+> Add the following in the your application file web.xml
 ```
 <error-page>
    <exception-type>java.lang.Throwable</exception-type>
-   <location>/path/error.js</location>
+   <location>/path/error.jsp</location>
 </error-page>
 ```
 > Do not expose stack trace info in your error message to the user
