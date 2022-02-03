@@ -6,7 +6,8 @@
    <session-timeout>30</session-timeout>
    <cookie-config>
       <name>JSESSIONID</name>
-      <secure>true<secure>
+      <http-only>true</http-only>
+      <secure>true</secure>
    </cookie-config>
 </session-config>
 ```
