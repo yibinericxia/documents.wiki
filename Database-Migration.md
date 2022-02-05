@@ -21,3 +21,5 @@
 1. Turn on the debug mode
 
 2. Dump the SQL query string, such as query.unwrap(org.hibernate.Query.class).getQueryString()
+
+3. Catch exception locally using try/catch 
