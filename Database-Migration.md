@@ -1,8 +1,8 @@
 ### Oracle to Postgres
 
 1. Tools
-> JOOQ
-> Ora2Pg
+> * JOOQ
+> * Ora2Pg
 
 2. SQL
 > * nvl() -> coalesce()
