@@ -13,10 +13,12 @@
 > * use g(s)etCharacterStream() instead of g(s)etClob()
 > * use g(s)etBinaryStream() instead of g(s)etBlob()
 
-4. Need to use GROUP BY clause for any column in aggregate function or having functional dependency
+4. Move large files in Oracle database to lower-cost storage
+
+5. Need to use GROUP BY clause for any column in aggregate function or having functional dependency
 > Any column in the aggregate function or having functional dependency used in SELECT list expression needs to put into the GROUP BY clause.
 
-5. Automatic Type Conversions
+6. Automatic Type Conversions
 > Oracle will do automatic conversion of datatype when it makes sense, for example when sql statement expects a number but gets a string. This implicit data conversion will impact the performance as the index on the column of conversion will not be used and performance could be hit badly, particularly in PL/SQL procedure.
 
 > Postgres treats SQL as a type language strongly and takes the automatic conversion more seriously, so changes for correct datatype usage will be needed if the above scenario happens in database migration.
