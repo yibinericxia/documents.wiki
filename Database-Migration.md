@@ -8,6 +8,7 @@
 > * nvl() -> coalesce()
 > * sequence.nextval -> nextval('sequence')
 > * PL/SQL -> PL/pgSQL
+> * substr/dbms_lob.substr() -> substr()
 
 3. Java PreparedStatement & ResultSet methods during Oracle CLOB/BLOB -> Postgres TEXT/BYTEA
 > * use g(s)etCharacterStream() instead of g(s)etClob()
