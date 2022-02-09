@@ -18,7 +18,10 @@
 
 ### Debugging
 
-1. Turn on the debug mode
+1. Turn on the debug mode, for example, add the following in the application property file in Spring project using JPA
+```
+sping.jpa.show-sql=true
+```
 
 2. Dump the HQL query string, such as query.unwrap(org.hibernate.Query.class).getQueryString() if JPA is used
 
