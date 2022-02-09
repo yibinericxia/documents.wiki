@@ -20,6 +20,6 @@
 
 1. Turn on the debug mode
 
-2. Dump the SQL query string, such as query.unwrap(org.hibernate.Query.class).getQueryString()
+2. Dump the HQL query string, such as query.unwrap(org.hibernate.Query.class).getQueryString() if you use JPA
 
 3. Catch exception locally using try/catch 
