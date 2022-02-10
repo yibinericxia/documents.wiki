@@ -6,7 +6,7 @@
 
 2. SQL
 > * nvl() -> coalesce()
-> * sequence.nextval -> nextval('sequence')
+> * sequence.nextval -> nextval('sequence') and its type: BigDecimal -> BigInteger
 > * PL/SQL -> PL/pgSQL
 > * substr/dbms_lob.substr() -> substr()
 
