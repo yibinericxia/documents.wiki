@@ -26,8 +26,8 @@
 * [Nest(NestJS)](nestjs)
 
 ### Programming
-* [Pattern](pattern)
-* [Quality](quality)
+* [Pattern](programming-pattern)
+* [Quality](programming-quality)
 
 **Others**
 * [Design Considerations](design-considerations)
