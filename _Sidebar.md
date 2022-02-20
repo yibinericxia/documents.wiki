@@ -30,4 +30,4 @@
 * [Quality](quality)
 
 **Others**
-* [Design Considerations](https://github.com/yibinericxia/documents/wiki/design_considerations)
+* [Design Considerations](design-considerations)
