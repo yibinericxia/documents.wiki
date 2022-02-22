@@ -14,9 +14,9 @@ A cluster contains multiple pods and a pods may have multiple containers. A cont
 
 ## Cloud Deployment
 
-### FluxCD & Helm
+### Flux & Helm
 
-The application.yaml
+Flux and Helm can be used to automate the deployment of containers to Kubernetes clusters. Each application may have its own yaml file like something below:
 ```
 apiVersion: helm.fluxcd.io/v1
 kind: HelmRelease
