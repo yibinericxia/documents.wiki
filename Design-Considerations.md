@@ -14,6 +14,32 @@ A cluster contains multiple pods and a pods may have multiple containers. A cont
 
 ## Cloud Deployment
 
+### FluxCD & Helm
+
+The application.yaml
+```
+apiVersion: helm.fluxcd.io/v1
+kind: HelmRelease
+meetadata:
+  name: your-app-name
+  namespace: your-ns
+  annotations:
+    fluxcd.io/automated: "false"
+    filter.fluxcd.io/chart-image: semver:~0.4
+spec:
+  releaseName: your-app-name
+  chart:
+    git: git@githuub.com:repository.git
+    path: /flux/helm/app
+    ref: main
+  values:
+    ingress:
+      host: company.domain.com
+      tls:
+        secret: your-secret-string
+        certificateIssuer: your-cert-issuer-name
+```
+
 A simple ingress.yaml could be as follows:
 ```
 apiVersion: networking.k8s.io/v1
@@ -42,7 +68,7 @@ spec:
 with the helm chart value.yaml below:
 ```
 ingress:
-  host: company.domain.host
+  host: company.domain.com
   tls:
     secret: your-secret-string
     certificateIssuer: your-cert-issuer-name
