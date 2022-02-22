@@ -14,3 +14,33 @@ A cluster contains multiple pods and a pods may have multiple containers. A cont
 
 ## Cloud Deployment
 
+A simple ingress.yaml could be as follows:
+```
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: {{ .Release.Name }}
+  annotations:
+    kubernetes.io/ingrerss.class: kong
+spec:
+  rules:
+  - host: {{ .Values.ingress.host }}
+    http:
+      paths:
+      - path: /api/to/path
+        pathType: Prefix
+        backend:
+          service:
+            name: {{ .Release.Name }}
+            port:
+              number: {{ .Values.service.externalPort }}
+```
+with the helm chart value.yaml below:
+```
+ingress:
+  host: company.domain.host
+service:
+  type: clusterIP
+  externalPort: 8080
+  internalPort: 8080
+```
