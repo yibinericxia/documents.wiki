@@ -23,6 +23,10 @@ metadata:
   annotations:
     kubernetes.io/ingrerss.class: kong
 spec:
+  tls:
+  - hosts:
+      - {{ .Values.ingress.host }}
+    secretName: {{ .Values.ingress.tls.secret }}
   rules:
   - host: {{ .Values.ingress.host }}
     http:
@@ -39,6 +43,9 @@ with the helm chart value.yaml below:
 ```
 ingress:
   host: company.domain.host
+  tls:
+    secret: your-secret-string
+    certificateIssuer: your-cert-issuer-name
 service:
   type: clusterIP
   externalPort: 8080
