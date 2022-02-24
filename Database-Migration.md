@@ -7,6 +7,7 @@
 2. SQL
 > * nvl() -> coalesce() and pay attention to the empty string which is handling differently between Oracle and Postgres
 > * sequence.nextval -> nextval('sequence') and its type: BigDecimal -> BigInteger
+> * merge -> insert on conflict
 > * PL/SQL -> PL/pgSQL
 > * substr/dbms_lob.substr() -> substr()
 
