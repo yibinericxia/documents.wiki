@@ -21,7 +21,7 @@
 > Any column in the aggregate function or having functional dependency used in SELECT list expression needs to put into the GROUP BY clause.
 
 6. Sequence Cacheing
-> Oracle shares the same cache among all the db sessions, but Postgres will pre-allocate sequence cache per session. Oracle and Postgres handle shutdown differently as well. So if your logic design which depends on the order of sequence may need to change.
+> Oracle shares the same cache among all the db sessions, but Postgres will pre-allocate sequence cache per session. Oracle and Postgres handle shutdown differently as well. So if your logic design which depends on the order of sequence with cache size more than 1 may need to change.
 
 7. Automatic Type Conversions
 > Oracle will do automatic conversion of datatype when it makes sense, for example when sql statement expects a number but gets a string. This implicit data conversion will impact the performance as the index on the column of conversion will not be used and performance could be hit badly, particularly in PL/SQL procedure.
