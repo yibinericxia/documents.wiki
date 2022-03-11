@@ -5,12 +5,9 @@ lazy
 
 ### Potential Memory Issues
 
-1. Metaspace
-Metaspace is the native memory for Java class metadata. In Java 8 and later it is not part of heap any more. The default of MaxMetaspaceSize depends on the environment, for some Kubernetes container, it is 100M, we can change it through JAVA_OPTIONS by 
-```
--XX:MaxMetaspaceSize=512M 
-```
-or deployment yaml file
+**Metaspace**
+
+Metaspace is the native memory allocated for Java class metadata including static content. Before Java 8, it is called PermGen which is the memory to store class and method objects in heap with the setting of "-XX:MaxPermSize". In Java 8 and later it is called Metaspace, and it is directly limited by the OS and not part of heap any more. The default of MaxMetaspaceSize depends on the environment, for some Kubernetes container, it is 100M. It can be changed via "-XX:MaxMetaspaceSize=512m". For example, we can put something below in the deployment yaml file
 ```
 spec
   containers:
@@ -18,9 +15,9 @@ spec
     - name: JavA_OPTIONS
       value: '-Xms128m -Xmx1024m -XX:MaxmetaspaceSiize=512m'
 ```
-so that the garbage collection can be triggered to deallocate class metadata and recycled to the OS. If metaspace is exausted, the **java.lang.OutOfMemoryError: Metaspace** will be issued. The detailed metaspace info can be viewed by the following command:
+so that the garbage collection can be triggered to deallocate dead class metadata and recycled to the OS. If metaspace is exausted, the **java.lang.OutOfMemoryError: Metaspace** will be issued. The detailed metaspace (MC) and garbage collection (GC) info can be viewed by the following command:
 
 ```
 jstat -gcmetacapacity appPID
 ```
-There are some other settings like MaxMetaspaceFreeRatio and MinMetaspaceFreeRatio
+There are some other settings like MaxMetaspaceFreeRatio with the default value of 70% and MinMetaspaceFreeRatio with the default value of 40%.
