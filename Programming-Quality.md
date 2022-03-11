@@ -13,7 +13,7 @@ spec
   containers:
   - env:
     - name: JavA_OPTIONS
-      value: '-Xms128m -Xmx1024m -XX:MaxmetaspaceSiize=512m'
+      value: '-Xms128m -Xmx1024m -XX:MaxmetaspaceSiize=512m -XX:NativeMemoryTracking=summary'
 ```
 so that the garbage collection can be triggered to deallocate dead class metadata and recycled to the OS. If metaspace is exausted, the **java.lang.OutOfMemoryError: Metaspace** will be issued. The detailed metaspace (MC) and garbage collection (GC) info can be viewed by the following command:
 
