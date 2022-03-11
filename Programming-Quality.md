@@ -3,6 +3,9 @@
 ### Design Consideration
 lazy
 
+### Use SonarLint & SonarQube
+Clean As You Code (CAYC)
+
 ### Potential Memory Issues
 
 **Metaspace**
