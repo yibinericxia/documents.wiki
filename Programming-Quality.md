@@ -19,5 +19,6 @@ so that the garbage collection can be triggered to deallocate dead class metadat
 
 ```
 jstat -gcmetacapacity appPID
+[docker exec myApp] jcmd myAppPID VM.native_memory summary
 ```
 There are some other settings like MaxMetaspaceFreeRatio with the default value of 70% and MinMetaspaceFreeRatio with the default value of 40%.
