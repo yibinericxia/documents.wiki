@@ -15,7 +15,9 @@
 > * substr/dbms_lob.substr() -> substr()
 
 3. Java PreparedStatement & ResultSet methods during Oracle CLOB/BLOB -> Postgres TEXT/BYTEA
+> * Clob -> Reader
 > * use g(s)etCharacterStream() instead of g(s)etClob()
+> * Blob -> InputStream
 > * use g(s)etBinaryStream() instead of g(s)etBlob()
 
 4. Move large files in Oracle database to lower-cost storage
