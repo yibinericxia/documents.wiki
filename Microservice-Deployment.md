@@ -47,4 +47,4 @@ service:
 ...
 ```
 
-Please refer the [Design Consideration](https://github.com/yibinericxia/documents/wiki/Design-Considerations) for more details.
+Please refer to the [Design Considerations](https://github.com/yibinericxia/documents/wiki/Design-Considerations) for more details.
