@@ -1,3 +1,14 @@
+### Credentials
+Never put credentials directly into source code or property files. Create deploy specific property file with the environment variables for injection, for example, we can have the following in application-cert.yaml:
+```
+spring:
+  datasource:
+    url: ${ORACLE_HOST}
+    username: ${ORACLE_USERNAME}
+    password: ${ORACLE_PASSWORD}
+...
+```
+
 ### Secure cookies
 * JSESSIONID for Java platform
 > Add the following in the your application file web.xml for Servlet 3.0 and above
