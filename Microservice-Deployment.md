@@ -46,3 +46,5 @@ service:
   internalPort: 8123
 ...
 ```
+
+Please refer the [Design Consideration](https://github.com/yibinericxia/documents/wiki/Design-Considerations) for more details.
