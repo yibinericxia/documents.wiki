@@ -77,3 +77,6 @@ service:
   externalPort: 8080
   internalPort: 8080
 ```
+
+### References
+1. https://github.com/yibinericxia/documents/wiki/microservice-deployment
