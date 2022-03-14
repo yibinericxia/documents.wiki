@@ -31,3 +31,4 @@
 
 **Others**
 * [Design Considerations](design-considerations)
+* [Deployment Considerations](deployment-considerations)
