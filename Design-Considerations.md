@@ -12,3 +12,10 @@ Load balancer service directs traffic to pods and with service mesh, for example
 
 A cluster contains multiple pods and a pods may have multiple containers. A container is a process or application unit.
 
+## In-memory Caching & Clustering
+
+### Redis
+
+### Hazelcast
+
+### Memcached
