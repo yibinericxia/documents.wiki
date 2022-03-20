@@ -39,6 +39,9 @@ hazelcast:
   # partition for scale down without data loss
   partition-group:
     enabled: true
-    group-type: HOST_AWARE/ZONE_AWARE
+    group-type: NODE_AWARE/ZONE_AWARE/HOST_AWARE
+    # define members below if HOST_AWARE is used
+    # member-group:
+    #   - 10.10.0.*
 ```
 If your Kubernetes cluster uses RBAC and you do not use DNS for member discovery, you can apply RBAC configuration in a file rbac.yaml
