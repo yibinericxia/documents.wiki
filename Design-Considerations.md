@@ -46,3 +46,6 @@ hazelcast:
     #     - 10.10.3.*
 ```
 If your Kubernetes cluster uses RBAC (Rule Based Access Control) and you do not use DNS for member discovery, you can apply RBAC configuration in a file rbac.yaml. The feature of Graceful Shutdown with JVM parameters can also be used to prevent the data loss when scaling down.
+
+## Session Persistance
+High traffic websites requires multiple instances of the application running in parallel which can pose an out-of-sync issue if each instance keeps an isolated copy of its session data. Sharing session cache can be used to avoid this issue by JCache API with Hazelcast implementation
