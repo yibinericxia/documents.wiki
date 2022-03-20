@@ -20,6 +20,25 @@ Redis is an open source IMDB (In-Memory Database) focuses on data storage.
 ### Memcached
 
 ### Hazelcast
-Hazelcast IMDG (In-Memory Data Grid) is an OSS which store data in RAM, spread and replicate it across the cluster, and perform computations in parallel with high-speed. It can be deployed in two ways: Embedded or Client/Server. Embedded Hazelcast is for async or high performance computing as it has low-letency data access, however it Hazelcast member libraries are only available in Java. Client/Server Hazelcast has better scalability as client and server scalability can be address independently, and clients can be written in many other languages. Its CP (Consistency & Partition resistance) Subsystem build a strongly consistent layer using Raft consensus algorithm and FencedLock for distributed data.
+Hazelcast IMDG (In-Memory Data Grid) is an OSS which store data in RAM, spread/partition and replicate it across the cluster for sharing, and perform computations in parallel with high speed. It supports auto discovery of cluster nodes (members) and can be deployed in two ways: Embedded or Client/Server. Embedded Hazelcast is for async or high performance computing as it has low-letency data access, however it Hazelcast member libraries are only available in Java and scale along with the application. Client/Server Hazelcast has better scalability as client and server scalability can be address independently, and clients can be written in many other languages. Its CP (Consistency & Partition resistance) Subsystem build a strongly consistent layer using Raft consensus algorithm and FencedLock for distributed data.
 
 Example applications includes simulations, payment processing, e-commerce engines, event notifications, etc.
+
+The file hazelcast.yaml in embedded Hazelcast application may look like something below:
+```
+hazelcast:
+  cluster-name: yourHazelcastClusterName
+  network:
+    join:
+      multicast:
+        enabled: false
+      kubernetes:
+        enabled: true
+        # comment out the following if DNS lookup mode is using for auto discovery
+        # service-dns: yourHeadlessServiceDNSName
+  # partition for scale down without data loss
+  partition-group:
+    enabled: true
+    group-type: HOST_AWARE/ZONE_AWARE
+```
+If your Kubernetes cluster uses RBAC and you do not use DNS for member discovery, you can apply RBAC configuration in a file rbac.yaml
