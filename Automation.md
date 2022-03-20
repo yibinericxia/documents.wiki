@@ -1,6 +1,6 @@
 ### DevOps
 
-DevOps combines Dev (software development) and Ops (IT operation) to automatic process in the whole SDLC (software development life cycle). The process of Dev contains using IDE (Intellij, Eclipse, Code, etc) and SCM (Github, GitBucket, etc) with some Agile tools (Jira, Trello, etc). The process of Ops consists of automation of package/build, quality/testing, security/validation, deploy/host, etc. Ops tools includes Jenkins, Maven/Gradle, JUnit/NUnit, SonarQube, Nexus, Docker, Kubernetes (with Helm charts), Flux etc.
+DevOps combines Dev (software development) and Ops (IT operation) to automatic process in the whole SDLC (software development life cycle). The process of Dev contains using IDE (Intellij, Eclipse, Code, etc) and SCM (Github, GitBucket, etc) with some Agile tools (Jira, Trello, etc). The process of Ops consists of automation of package/build, quality/testing, security/validation, deploy/host, etc. Ops tools and platforms includes [Jenkins](jenkins), Maven/Gradle, JUnit/NUnit, SonarQube, Nexus, Docker, Kubernetes (with Helm charts), [Flux](flux) etc.
 
 ### Docker
 
