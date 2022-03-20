@@ -12,6 +12,7 @@
 * [Automation](automation)
 * [Jenkins](jenkins)
 * [Flux](flux)
+* [Kubernetes](kubernetes)
 * [Flows](flows)
 
 ### Security
