@@ -31,6 +31,9 @@ cookie.setHttpOnly(true);
 ```
 Some servers, such as Tomcat 7.0 and above, the HttpOnly is enabled by default.
 
+### Session over cookie
+An HTTP session store user information for multiple HTTP requests as each one is stateless. Since cookies are maintained on a client's computer, the session is preferred due to the fact it variables for user sensitive data are maintained on a server.
+
 ### Prevent stack traces
 > Add the following in the your application file web.xml
 ```
