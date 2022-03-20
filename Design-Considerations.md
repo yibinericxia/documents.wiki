@@ -24,7 +24,7 @@ Hazelcast IMDG (In-Memory Data Grid) is an OSS which store data in RAM, spread/p
 
 Example applications includes simulations, payment processing, e-commerce engines, event notifications, etc.
 
-The file hazelcast.yaml in embedded Hazelcast application may look like something below:
+The file hazelcast.yaml in application may look like something below:
 ```
 hazelcast:
   cluster-name: yourHazelcastClusterName
@@ -36,7 +36,7 @@ hazelcast:
         enabled: true
         # comment out the following if DNS lookup mode is using for auto discovery
         # service-dns: yourHeadlessServiceDNSName
-  # partition for scale down without data loss
+  # partition for data loss prevention
   partition-group:
     enabled: true
     group-type: NODE_AWARE/ZONE_AWARE/HOST_AWARE
@@ -44,4 +44,4 @@ hazelcast:
     # member-group:
     #   - 10.10.0.*
 ```
-If your Kubernetes cluster uses RBAC and you do not use DNS for member discovery, you can apply RBAC configuration in a file rbac.yaml
+If your Kubernetes cluster uses RBAC and you do not use DNS for member discovery, you can apply RBAC configuration in a file rbac.yaml. The feature of Graceful Shutdown with JVM parameters can also be used to prevent the data loss when scaling down.
