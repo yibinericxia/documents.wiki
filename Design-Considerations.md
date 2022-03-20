@@ -45,4 +45,4 @@ hazelcast:
     #   - - 10.10.0.*
     #     - 10.10.3.*
 ```
-If your Kubernetes cluster uses RBAC and you do not use DNS for member discovery, you can apply RBAC configuration in a file rbac.yaml. The feature of Graceful Shutdown with JVM parameters can also be used to prevent the data loss when scaling down.
+If your Kubernetes cluster uses RBAC (Rule Based Access Control) and you do not use DNS for member discovery, you can apply RBAC configuration in a file rbac.yaml. The feature of Graceful Shutdown with JVM parameters can also be used to prevent the data loss when scaling down.
