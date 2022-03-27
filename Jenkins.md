@@ -16,8 +16,9 @@ pipeline {
   }
   environment {
     PROJECT_NAME = 'my-app'
+    BRANCH_NAME = GIT_BRANCH.split('/')[-1].trim().toLowerCase()
     DOCKERFILE_PATH = 'path/to/file'
-    GITHUB_SSH_CREDENTIALS = 'my-secret'
+    GITHUB_SSH_CREDENTIALS = credentials('my-secret')
   }
   parameters {
     string(name: 'branch', defaultValue: '${env.BRANCH}', description: 'scm branch')
@@ -50,6 +51,10 @@ pipeline {
       stages {
         stage('Unit Test') {
           agent {
+            dockerfile {
+              filename 'Dockerfile'
+              ...
+            }
           }
           steps {
             script {
