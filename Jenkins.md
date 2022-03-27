@@ -90,4 +90,4 @@ pipeline {
 ```
 
 ### Reference
-https://jenkins.io/doc/pipeline/jenkinsfile/
+https://jenkins.io/doc/book/pipeline/jenkinsfile/
