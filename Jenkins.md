@@ -88,3 +88,6 @@ pipeline {
   }
 }
 ```
+
+### Reference
+https://jenkins.io/doc/pipeline/jenkinsfile/
