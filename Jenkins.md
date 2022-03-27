@@ -1,3 +1,85 @@
-### Jenkinsfile
+## Jenkinsfile
+
+### General Info
+This file can be created through the classic UI or in the IDE/text editor. It should be in source control within its project repository. 
 
 ### Pipeline
+It supports two syntaxes: declarative & scripted. It could contains agent, options, environment, parameters, and stages blocks. A sample file is as follows:
+```
+pipeline {
+  agent {
+    label 'Docker-enabled'
+  }
+  options {
+    timestamps()
+    disableConcurrentBuilds()
+  }
+  environment {
+    PROJECT_NAME = 'my-app'
+    DOCKERFILE_PATH = 'path/to/file'
+    GITHUB_SSH_CREDENTIALS = 'my-secret'
+  }
+  parameters {
+    string(name: 'branch', defaultValue: '${env.BRANCH}', description: 'scm branch')
+    choice(name: 'DEPLOY_ENV', choices: ['dev', 'uat', 'cert', 'prod'], description: 'deploy env')
+  }
+  stages {
+    stage('Static Analysis') {
+    }
+    stage('Build') {
+      steps {
+        script {
+          sh 'make'
+          envJAR_FILE = '**/target/*.jar'
+        }
+      }
+    }
+    stage('Docker') {
+      when {
+        expression {
+          "${params.DEPLOY_ENV}" ==~ /(dev/uat/cert/prod)/
+        }
+      }
+      steps {
+        script {
+          ...
+        }
+      }
+    }
+    stage('Test') {
+      stages {
+        stage('Unit Test') {
+          agent {
+          }
+          steps {
+            script {
+              ...
+            }
+          }
+        }
+        stage('SonarQube') {
+          agent {
+          }
+          steps {
+            script {
+              ...
+            }
+          }
+        }
+      }
+    }
+    stage('Deploy') {
+      when {
+        expression {
+          currentBuild.result == null || currentBuild.result == 'SUCCESS'
+        }
+      }
+      steps {
+        script {
+          ...
+        }
+      }
+    }
+  }
+}
+```
