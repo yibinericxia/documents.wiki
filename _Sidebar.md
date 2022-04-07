@@ -12,6 +12,7 @@
 * [Automation](automation)
 * [Jenkins](jenkins)
 * [Flux](flux)
+* [Helm](helm)
 * [Kubernetes](kubernetes)
 * [Docker](docker)
 * [Flows](flows)
