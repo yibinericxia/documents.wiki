@@ -33,13 +33,3 @@
 
 > Postgres treats SQL as a type language strongly and takes the automatic conversion more seriously, so changes for correct datatype usage will be needed if the above scenario happens in database migration.
 
-### Debugging
-
-1. Turn on the debug mode, for example, add the following in the application property file in Spring project using JPA
-```
-sping.jpa.show-sql=true
-```
-
-2. Dump the HQL query string, such as query.unwrap(org.hibernate.Query.class).getQueryString() if JPA is used
-
-3. Catch exception locally using try/catch 
