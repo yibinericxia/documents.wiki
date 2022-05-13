@@ -1,10 +1,10 @@
 ## API Design
 
-API-first & Security-first design is very important. There are two popular API specifications: 1) OpenAPI Specification (OAS) also known as Swagger and 2) Restful API Modeling Language (RAML).
+There are two popular API specifications: 1) [OpenAPI Specification](https://www.openapis.org/) (OAS) also known as Swagger and 2) [Restful API Modeling Language](https://raml.org/) (RAML). The former has more users than the latter. API-first & Security-first design consists of the following important aspects:
 
 ### Versioning
 1. use /api/v1/resource in url path
-2. use ?version=1 in request parameters
+2. use version=1 in request parameters
 
 ### paths and operation methods
 
@@ -28,6 +28,3 @@ Request body validation
 
 [Test](microservice-test)
 
-### References
-1. [OpenAPI Specification](https://www.openapis.org/)
-2. [Restful API Modeling Language](https://raml.org/)
