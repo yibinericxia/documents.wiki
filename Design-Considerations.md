@@ -1,3 +1,9 @@
+## Design Considerations 
+
+### The Twelve Factor App Methodology
+
+The [Twelve Factor App](https://12factor.net) is a set of well-known practices for companies to design and build SaaS apps with considerations of portability, scalability and resilience
+
 ## Cloud Infrastructure
 
 ### Ingress Controller for Kubernetes
