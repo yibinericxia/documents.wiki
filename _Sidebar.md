@@ -19,6 +19,7 @@
 
 ### Security
 * [Overview](overview)
+* [DoS](dos)
 * [XSS](xss)
 * [CSRF](csrf)
 * [Acronyms](security-acronyms)
