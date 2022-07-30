@@ -5,6 +5,7 @@
 * [Deployment](microservice-deployment)
 
 ### Database
+* [Design](database-design)
 * [Migration](database-migration)
 * [Test](database-test)
 
