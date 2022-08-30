@@ -1,12 +1,16 @@
+### Migration
+* [Migration to Microservice](microservice-migration)
+* [Database Migration](database-migration)
+
 ### Microservice
-* [Migration](microservice-migration)
 * [API](microservice-api)
+* [Security](microservice-security)
 * [Test](microservice-test)
 * [Deployment](microservice-deployment)
 
 ### Database
 * [Design](database-design)
-* [Migration](database-migration)
+* [Security](database-security)
 * [Test](database-test)
 
 ### CI/CD
