@@ -3,4 +3,5 @@
 * XXE: XML External Entities
 * CSP: Content Security Policy
 * CPNI: Customer Proprietary Network Information
+* PII: Personally Identifiable Information
 
