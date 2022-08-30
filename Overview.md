@@ -59,5 +59,9 @@ An HTTP session store user information for multiple HTTP requests as each one is
 * CSRF: Cross-Site Request Forgery
 * XSS: Cross-Site Scripting
 
+### Others
+* [Microservice Security](microservice-security)
+* [Database Security](database-security)
+
 **Reference**
 * https://owasp.org
