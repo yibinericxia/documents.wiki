@@ -1,4 +1,6 @@
-### Data Striping
+### Data Striping/Nulling Out
+
+Data appears null 
 
 ### Data Obfuscation
 
@@ -13,3 +15,8 @@ Main techniques:
 > Customize masking demands a lot of efforts
  
 > Irreversible masking protects the data
+
+### Packages/PlugIn
+
+1. Postgressl anonymaizer
+2. DbDefence
