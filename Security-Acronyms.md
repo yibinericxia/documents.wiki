@@ -5,4 +5,5 @@
 * CPNI: Customer Proprietary Network Information
 * PII: Personally Identifiable Information
 * BIN: Bank Identifier Number
+* PAN: Permanent Account Number
 
