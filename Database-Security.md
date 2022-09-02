@@ -10,13 +10,14 @@ Main techniques:
 2. Tokenization
 
 3. Masking
-> Use fake data to mask original real sensitive data with data integrity, so it can be used for development, testing, training, even for public sharing. Data could of PII, such as credit card number of 16 digits need to pass chechsum and the first 6 digits of BIN needs to be kept without masking.
+> Use fake data to mask original real sensitive data with data integrity, so it can be used for development, testing, training, even for public sharing. Data could of PII, such as credit card number of 16 digits need to pass checksum and the first 6 digits of BIN needs to be kept without masking.
 
 > Customize masking demands a lot of efforts
  
-> Irreversible masking protects the data
+> Irreversible masking protects the data (ideally one copy with data access layer for dynamic transformation based on user roles)
 
 ### Packages/PlugIn
 
-1. Postgressl anonymaizer
-2. DbDefence
+1. Microsoft SQL DDM (Dynamic Data Masking)
+2. Postgressl anonymaizer
+3. DbDefence
