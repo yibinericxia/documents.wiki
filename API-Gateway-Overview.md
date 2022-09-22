@@ -12,5 +12,5 @@ It allows you to route requests based on path, hostname, headers, and other info
 
 ### API Management and Security
 
-It can behave as a centralized proxy server to manage authentication including API keys/tokens, rate limiting, bot detection, CORS. It also allows to set up a datastore, such as Redis, to store session information. API logging, caching, analytics can be performed in many API gateways.
+It can behave as a centralized proxy server to manage authentication including API keys/tokens, rate limiting, bot detection, CORS. It also allows to set up a datastore, such as Redis, to store session information. API logging, caching, tracing, monitoring, and related analytics can be performed in many API gateways.
 
