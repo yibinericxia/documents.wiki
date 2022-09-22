@@ -15,7 +15,7 @@
 
 ### API Gateway
 * [Nginx APIM](nginx-apim)
-* [Kong](kong)
+* [Kong Gateway](kong-gateway)
 
 ### CI/CD
 * [Automation](automation)
