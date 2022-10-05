@@ -18,7 +18,7 @@ pipeline {
     PROJECT_NAME = 'my-app'
     BRANCH_NAME = GIT_BRANCH.split('/')[-1].trim().toLowerCase()
     DOCKERFILE_PATH = 'path/to/file'
-    GITHUB_SSH_CREDENTIALS = credentials('my-secret')
+    IMAGE_TAG = "${env.APP_VERSION}"
   }
   parameters {
     string(name: 'branch', defaultValue: '${env.BRANCH}', description: 'scm branch')
@@ -43,7 +43,8 @@ pipeline {
       }
       steps {
         script {
-          ...
+          sh "docker build -t registryName/repoName/${PROJECT_NAME}:${IMAGE_TAG} -f ${DOCKERFILE_PATH} ."
+          sh "docker push registryName/repoName/${PROJECT_NAME}:${IMAGE_TAG}"
         }
       }
     }
