@@ -3,6 +3,23 @@
 ### General Info
 This file can be created through the classic UI or in the IDE/text editor. It should be in source control within its project repository. 
 
+### Jenkins Shared Library
+Put common Groovy scripts into a repository and add the library in Jenkins with the name and retrieval method version for each project to use.
+```
+try {
+  library(
+    identifier: 'jsl-libraryName@version',
+    retriever: modernSCM([
+      $class: 'GitSCMSource',
+      remote: 'url/to/library/git/repo',
+      credentialsId: 'gitCredentials'
+    ])
+  ) _
+} catch (Exception e) {
+  ...
+}
+```
+
 ### Pipeline
 It supports two syntaxes: declarative & scripted. It could contains agent, options, environment, parameters, and stages blocks. A sample file is as follows:
 ```
