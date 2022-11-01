@@ -8,7 +8,7 @@ Put common Groovy scripts into a repository and add the library in Jenkins with 
 ```
 try {
   library(
-    identifier: 'jsl-libraryName@version',
+    identifier: 'jslLibraryName@version',
     retriever: modernSCM([
       $class: 'GitSCMSource',
       remote: 'url/to/library/git/repo',
