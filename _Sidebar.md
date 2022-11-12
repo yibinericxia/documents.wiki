@@ -13,6 +13,11 @@
 * [Security](database-security)
 * [Test](database-test)
 
+### Job Processing
+* [Message Queue](message-queue)
+* [Event Streaming](event-streaming)
+* [Batch Processing](batch-processing)
+
 ### API Gateway
 * [Overview](api-gateway-overview)
 * [Nginx APIM](nginx-apim)
