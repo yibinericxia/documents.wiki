@@ -14,6 +14,7 @@
 * [Test](database-test)
 
 ### Job Processing
+* [Overview](job-processing-overview)
 * [Message Queue](message-queue)
 * [Event Streaming](event-streaming)
 * [Batch Processing](batch-processing)
