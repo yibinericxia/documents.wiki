@@ -6,7 +6,9 @@ Data can be exposed in many formats, such as graph, search, and processed with p
 
 ### Usage
 
-
+1. Streaming brokers can deliver the topic to many subscribers without the need for replication
+2. Subscribers can be set up to do different things with the same topic data.
+3. Streaming brokers always deliver in the same order that topics are queued.
 
 ### Apache Kafka
 
