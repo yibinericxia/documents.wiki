@@ -12,4 +12,14 @@ Data can be exposed in many formats, such as graph, search, and processed with p
 
 ### Apache Kafka
 
+Kafka is a typical event streaming platform consisting of servers and clients via the TCP protocol with events organized and stored in topics. Topics are partitioned so a topic is spread over a number of buckets located on different Kafka brokers.
+
+#### References
+https://kafka.apache.org/documentation/
+
 ### Apache Pulsar
+
+Pulsar combines both the traditional messaging queue and streaming for real-time processing. 
+
+#### References
+https://pulsar.apache.org/docs/concepts-architecture-overview/
