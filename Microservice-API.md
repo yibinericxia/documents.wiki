@@ -26,5 +26,9 @@ Query parameter validation
 
 Request body validation
 
+Test using [Postman](https://www.postman.com/automated-testing/)
+
+Test using [Ply](https://ply-ct.org/ply/)
+
 [Test](microservice-test)
 
