@@ -47,4 +47,11 @@ service:
 ...
 ```
 
+### Verification
+
+If docker container is used, we can access the it via "kubectl exec -it podName -n namespaceName -- /bin/sh" and do some basic checks, such as OS version, server configurations, etc
+```
+cat /etc/os-release
+```
+
 Please refer to the [Design Considerations](https://github.com/yibinericxia/documents/wiki/Design-Considerations) for more details.
