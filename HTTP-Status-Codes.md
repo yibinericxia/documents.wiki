@@ -4,25 +4,28 @@
 
 * 200: OK
 
-* 201: Created
+* 201: Created (for POST method)
+
+* 202: Accepted (for asynchronous/batch processing)
 
 ### 3xx: redirect
 
-* 301: permanet redirect
+* 301: Permanet Redirect
 
-* 302: temporary redirect
+* 302: Temporary Redirect
 
 * 304: Not modified
 may need to clear the browser/DNS cache data, or disable browser extensions
 
 ### 4xx: client error
 
-* 401: 
+* 400: Bad Request
 
-* 403: Forbidden
-no permission to access the resource
+* 401: Unauthorized (for user invalid credentials)
 
-* 404: Not found
+* 403: Forbidden (for user lack of privileges to access the resource)
+
+* 404: Not found (for non-existing resource, or no permission to resource for security)
 
 ### 5xx: server error
 
