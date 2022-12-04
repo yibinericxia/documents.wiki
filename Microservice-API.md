@@ -3,10 +3,16 @@
 There are two popular API specifications: 1) [OpenAPI Specification](https://www.openapis.org/) (OAS) also known as Swagger and 2) [Restful API Modeling Language](https://raml.org/) (RAML). The former has more users than the latter. API-first & Security-first design consists of the following important aspects:
 
 ### Versioning
-1. use /api/v1/resource in url path
-2. use version=1 in request parameters
+1. Use /v1/ or /api/v1/ as a base url in the server url path in front of the resource endpoint
+   easy to route via ingress/gateway and cache
+2. Use version=v1 as a query parameter in the resource endpoint
+   easy to default to
+3. Use HTTP header
+4. Use custom content negotiation
 
-### paths and operation methods
+### Paths and Operation Methods
+1. No verbs in the path. Use plurals and kebab-case in static path for resource collection. Use lowerCamel for path/query parameters for unique resource.
+2. Use HTTP methods for resource operations. Strictly follow Idempotent policy on GET, PUT, PATCH, DELETE. GET is read-only and cache-save without request body. No request body for DELETE as well. Use 201 status code for POST.
 
 ### data-centered
 
