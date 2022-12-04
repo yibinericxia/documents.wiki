@@ -27,6 +27,10 @@ may need to clear the browser/DNS cache data, or disable browser extensions
 
 * 404: Not found (for non-existing resource, or no permission to resource for security)
 
+* 406: Not Acceptable (for request with unsupported content negotiation defined in header of Accept, Accept-Encoding or Accept-Language)
+
+* 415: Unsupported Media Type (for request with unsupported format defined in header of Content-Type or Centent-Encoding)
+
 ### 5xx: server error
 
 
