@@ -28,7 +28,7 @@ The project-specific configuration other than sensitive data should be kept in t
 
 #### settings.xml
 
-The global or user configuration and credentials should be kept in the settings.xml under \${maven.home}/conf/ or ${user.home}/.m2/. This file could contains the following elements within the settings:
+The global or user configuration and credentials should be kept in the settings.xml under "${maven.home}/conf/" or "${user.home}/.m2/". This file could contains the following elements within the settings:
 * localRepository: location for all the project dependencies cached, normally ${user.home}/.m2/repository
 * interactiveMode: a boolean value to allow user to interact or not
 * offline: a boolean value for app to operate in offline mode or not
