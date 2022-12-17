@@ -1,6 +1,6 @@
 ### DevOps
 
-DevOps combines Dev (software development) and Ops (IT operation) to automatic process in the whole SDLC (software development life cycle). The process of Dev contains using IDE (Intellij, Eclipse, Code, etc) and SCM (Github, GitBucket, etc) with some Agile tools (Jira, Trello, etc). The process of Ops consists of automation of package/build, quality/testing, security/validation, deploy/host, etc. Ops tools and platforms includes [Jenkins](jenkins), Maven/Gradle/Npm, JUnit/NUnit, [SonarQube](https://docs.sonarqube.org/latest), Nexus, [Docker](docker), Kubernetes (with [Helm](helm) charts), [Flux](flux) etc.
+DevOps combines Dev (software development) and Ops (IT operation) to automatic process in the whole SDLC (software development life cycle). The process of Dev contains using IDE (Intellij, Eclipse, Code, etc) and SCM (Github, GitBucket, etc) with some Agile tools (Jira, Trello, etc). The process of Ops consists of automation of package/build, quality/testing, security/validation, deploy/host, etc. Ops tools and platforms includes [Jenkins](jenkins), [Maven](https://maven.apache.org/)/[Gradle](https://gradle.org/)/[npm](https://www.npmjs.com/), JUnit/NUnit, [SonarQube](https://docs.sonarqube.org/latest), Nexus, [Docker](docker), Kubernetes (with [Helm](helm) charts), [Flux](flux) etc.
 
 ### Maven Project
 
@@ -43,5 +43,4 @@ The server id in settings.xml should match the id of the repository in the pom.x
 
 #### References
 
-* https://maven.apache.org/
 * [maven command cheatsheet](https://github.com/yibinericxia/CheatSheet/wiki/maven-commands)
