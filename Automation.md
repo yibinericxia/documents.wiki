@@ -43,4 +43,5 @@ The server id in settings.xml should match the id of the repository in the pom.x
 
 #### References
 
-* [mvn](https://github.com/yibinericxia/CheatSheet/wili/maven-commands)
+* https://maven.apache.org/
+* [maven command cheatsheet](https://github.com/yibinericxia/CheatSheet/wiki/maven-commands)
