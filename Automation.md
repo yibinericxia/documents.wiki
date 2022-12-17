@@ -4,17 +4,31 @@ DevOps combines Dev (software development) and Ops (IT operation) to automatic p
 
 ### Maven Project
 
+Apache Maven automates project setup and build process, such as setting up dependency management, downloading dependencies, compiling source code, running tests, packaging code into jar/war/zip files, and uploading to the central repository system or deploying to a server.
 
-#### pom.xml
+#### pom.xml (project object model)
 
-The project-specific configuration other than sensitive data should be kept in the pom.xml as a part of source code repository.
+The project-specific configuration other than sensitive data should be kept in the pom.xml as a part of source code repository. This file could contains the following elements with the project:
+* modelVersion
+* parent
+* groupId
+* artifactId
+* packaging
+* version
+* modules
+* url
+* name
+* description
+* properties
 * repositories
+* dependencies
+* dependencyManagement
 * profiles
 * build
 
 #### settings.xml
 
-The global or user configuration and credentials should be kept in the settings.xml under ${maven.home}/conf/ or ${user.home}/.m2/. This file could contains the following elements:
+The global or user configuration and credentials should be kept in the settings.xml under ${maven.home}/conf/ or ${user.home}/.m2/. This file could contains the following elements within the settings:
 * localRepository: location for all the project dependencies cached, normally ${user.home}/.m2/repository
 * interactiveMode: a boolean value to allow user to interact or not
 * offline: a boolean value for app to operate in offline mode or not
@@ -29,4 +43,4 @@ The server id in settings.xml should match the id of the repository in the pom.x
 
 #### References
 
-* [mvn](CheatSheet/wili/maven-commands)
+* [mvn](https://github.com/yibinericxia/CheatSheet/wili/maven-commands)
