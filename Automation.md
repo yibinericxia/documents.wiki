@@ -32,7 +32,7 @@ The global or user configuration and credentials should be kept in the settings.
 * localRepository: location for all the project dependencies cached, normally ${user.home}/.m2/repository
 * interactiveMode: a boolean value to allow user to interact or not
 * offline: a boolean value for app to operate in offline mode or not
-* pluginGroups: group a list of elements with a groupId. The default contains org.apache.maven.plugins
+* pluginGroups: group a list of elements with a groupId. The default contains org.apache.maven.plugins & org.codehaus.mojo.
 * servers: server credentials for the repository
 * mirrors: define an alternative mirror for a particular repository
 * proxies: configure a proxy for HTTP requests with only one proxy can be active at a time
