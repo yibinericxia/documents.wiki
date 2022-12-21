@@ -18,7 +18,7 @@ Each tier runs on its own system platform and forms the technology stacks depend
 
 NodeJS and Java/Spring are two main options in the application tier. To use which one mostly depends the team/individual experience and may 
 also be affected by the nature of business services, such as performance, I/O, etc
-* NodeJS: I/O intensive application services
+* NodeJS: I/O intensive application services (no multi-threading)
 * Java/Spring: CPU intensive application services
 
 ## Cloud Infrastructure
