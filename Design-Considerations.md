@@ -4,6 +4,23 @@
 
 The [Twelve Factor App](https://12factor.net) is a set of well-known practices for companies to design and build SaaS apps with considerations of portability, scalability and resilience
 
+## 3-tier Architecture & Technology Stacks
+
+The 3-tier architecture is a popular client-server architecture which consists of the following 3 tiers:
+* **presentation**: build with HTML, CSS and JS/TS, it is deployed as a client through a web browser or web-based applications via web frameworks.
+* **application**: hosted on distributed servers in cloud or on-premises, it takes the user inputs from the presentation tier, process and save data into the data tier, and delivers the business services back to the presentation tier.
+* **data**: also referred as storage tier, it provides the database services via relational or NoSQL databases.
+
+Each tier runs on its own system platform and forms the technology stacks depending on its technology options, such as
+* **PERN**: Postgres db, Express, React and NodeJS
+* **MERN**: Mongo db, Express, React and NodeJS
+* **MEAN**: Mongo db, Express, Angular and NodeJS
+
+NodeJS and Java/Spring are two main options in the application tier. To use which one mostly depends the team/individual experience and may 
+also be affected by the nature of business services, such as performance, I/O, etc
+* NodeJS: I/O intensive application services
+* Java/Spring: CPU intensive application services
+
 ## Cloud Infrastructure
 
 ### Ingress Controller for Kubernetes
