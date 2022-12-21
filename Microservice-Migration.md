@@ -6,6 +6,13 @@ The time factor plays an important role in project delivery. If the schedule is 
 
 How to divide the domains into different service components are critical.
 
+### Microservice Design consideration
+
+For the monolith code with the MVC design pattern, it will be easier to migrate into 3 layer microservice architecture consisting of the following:
+* presentation: API & Controller
+* service: DTO & business logic processing
+* data access: entity and repository/DAO
+
 ### Database consideration
 
 Ideally each microservice should have its own database so that its database schema or schemas out of the microservice can be changed independently. If the databasee is shared with other microservices or applicatons, it is recommended to use low level database operation, such as JDBC instead of JPA for relational database, so each database entity can be operated directly. Of course to use JDBC may involve more coding and potential issues in database migration due to its dependency on thee database vendor. See more details in [Database Migration](database-migration)
