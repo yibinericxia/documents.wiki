@@ -22,9 +22,14 @@ There are two popular API specifications: 1) [OpenAPI Specification](https://www
 
 Swagger
 
-OpenAPI v3
+### OpenAPI v3
 
 Use GitHub Actions too automatically generate JSON schemas and OpenAPI documentation, as well as test runs for code coverages and analysis metrics. See [Flows](flows) for more details.
+
+### API Linting
+
+[Spectral](https://stoplight.io/open-source/spectral) is a JSON/YAML linter which is often used to check rulesets for OpenAPI document, Postman collection, Kubernetes configuration, GitHub Action, etc.
+
 
 ## Validation & Test
 
