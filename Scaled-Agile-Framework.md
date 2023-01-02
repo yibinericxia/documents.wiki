@@ -1,6 +1,6 @@
 ### DevOps
 
-CI/CD
+[CI/CD automation](automation)
 
 ### References
 * https://www.scaledagileframework.com/
