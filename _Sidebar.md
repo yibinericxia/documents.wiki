@@ -27,6 +27,7 @@
 ### CI/CD
 * [Automation](automation)
 * [Maven](maven)
+* [Gradle](gradle)
 * [Jenkins](jenkins)
 * [Flux](flux)
 * [Helm](helm)
