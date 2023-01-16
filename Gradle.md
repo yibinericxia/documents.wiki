@@ -1,6 +1,71 @@
 ### Gradle Project
 
-It uses a Groovy-based Domain Specific Language (DSL) for creating project structure. 
+It uses a Groovy-based Domain Specific Language (DSL) for creating project structure. It is easy to incorporate new functionality into the project. You can defines the project and its tasks in its build configuration script file build.gradle. Build properties can be defined in a gradle.properties file. 
+
+The following sections are common in build.gradle:
+* plugins
+* task
+* wrapper
+* repositories
+* dependencies
+* configurations
+* test
+
+A sample build.gradle could be something as follows:
+```
+plugins {
+  id "jacoco"
+  id "org.sonarqube" version "2.7"
+  ...
+}
+
+apply plugin: 'war'
+apply plugin: 'spring-boot'
+...
+
+sourceCompatibility = JavaVersion.VERSION_1_8
+targetCompatibility = JavaVersion.VERSION_1_8
+
+task addFrontEnd (dependOn: 'front-end:npmBuild') {
+  doLast {
+    delete "front-end-webapp-folder"
+    copy {
+      from "front-end-dist-folder"
+      into "destination-folder"
+    }
+  }
+}
+
+war {
+  baseName = 'app'
+  dependsOn 'front-end'
+}
+...
+
+wrapper {
+  gradleVersion = '5.3.1'
+}
+
+repositories {
+  mavenCentral()
+  maven {
+    url = "https://your-repo-host/repo-name/releases"
+    credentials {
+      username = "$yourUsername"
+      password = "$yourPassword"
+    }
+  }
+}
+
+dependencies {
+  compile 'abc'
+  testCompile 'xyz' 
+}
+
+test {
+  useJUnit()
+}
+```
 
 ### Gradle Node Plugin
 
