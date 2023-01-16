@@ -1,8 +1,8 @@
 ### Gradle Project
 
-It uses a Groovy-based Domain Specific Language (DSL) for creating project structure. It is easy to incorporate new functionality into the project. You can defines the project and its tasks in its build configuration script file build.gradle. Build properties can be defined in a gradle.properties file. 
+The Gradle project created by the Groovy-based Domain Specific Language (DSL) is easy to be incorporated new functionality. The project and its tasks can be defined in its build configuration script file build.gradle with build properties in gradle.properties. 
 
-The following sections are common in build.gradle:
+The file build.gradle normally contains the following:
 * plugins
 * task
 * wrapper
@@ -11,7 +11,7 @@ The following sections are common in build.gradle:
 * configurations
 * test
 
-A sample build.gradle could be something as follows:
+A sample build.gradle is given as follows:
 ```
 plugins {
   id "jacoco"
@@ -101,4 +101,4 @@ node {
 
 ### References
 
-https://gradle.org/
+* https://gradle.org/
