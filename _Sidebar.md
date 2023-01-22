@@ -15,6 +15,7 @@
 
 ### Data Processing
 * [Overview](data-processing-overview)
+* [Java Message Service](java-message-service)
 * [Message Queue](message-queue)
 * [Event Streaming](event-streaming)
 * [Batch Processing](batch-processing)
