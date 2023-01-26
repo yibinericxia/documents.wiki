@@ -2,6 +2,13 @@
 
 ### Azure Service Bus
 
+**Queues**
+
+It is a multi-tenant message broker which offers Platform-as-a-Service (PaaS) so you do not need to worry about the lower infrastructure issues. For basic message concepts, please see more details in [message queue](message-queue).
+
+**Topics**
+
+You can use topics to send/receive messages in publish/subscribe pattern. It delivers the message in pull mode. 
 
 ### Azure Storage
 
