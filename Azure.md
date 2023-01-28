@@ -18,3 +18,6 @@ You can use topics to send/receive messages in publish/subscribe pattern. It del
 * Page Blob
 
 2. File Storage
+
+### References
+* https://learn.microsoft.com/en-us/java/api/overview/azure/storage-blob-readme?view=azure-java-stable
