@@ -43,3 +43,7 @@ Test using [Ply](https://ply-ct.org/ply/)
 
 [Test](microservice-test)
 
+### References
+* https://swagger.io/specification/
+* https://editor-next.swagger.io/
+* 
