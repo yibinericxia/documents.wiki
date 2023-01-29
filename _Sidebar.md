@@ -63,3 +63,4 @@
 * [Design Considerations](design-considerations)
 * [Deployment Considerations](deployment-considerations)
 * [HTTP Status Codes](http-status-codes)
+* [HTTP Content Type](http-content-type)
