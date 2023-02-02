@@ -12,7 +12,7 @@ There are two popular API specifications: 1) [OpenAPI Specification](https://www
 
 ### Paths and Operation Methods
 1. No verbs in the path. Use plurals and kebab-case in static path for resource collection. Use lowerCamel for path/query parameters for unique resource.
-2. Use HTTP methods for resource operations. Strictly follow Idempotent policy on GET, PUT, PATCH, DELETE. GET is read-only and cache-save without request body (the response body should be [] with 200 status code for resource collection). No request body for DELETE as well. Use 201 status code for POST which should return the response body with the format via Content-Type header.
+2. Use HTTP methods for resource operations. Strictly follow Idempotent policy on GET, PUT, PATCH, DELETE. GET is read-only and cache-save without request body (the response body should be [] with 200 status code for resource collection). No request body for DELETE as well. Use 201 status code for POST which should return the response body with the format via [Content-Type](http-content-type) header.
 
 ### data-centered
 
