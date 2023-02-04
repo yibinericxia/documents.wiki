@@ -1,5 +1,7 @@
 ### 1xx: informational request
 
+* 100: Continue (everything so far is OK and the client should continue with the request or ignore if if finished)
+
 ### 2xx: successful request
 
 * 200: OK
@@ -30,6 +32,8 @@ may need to clear the browser/DNS cache data, or disable browser extensions
 * 406: Not Acceptable (for request with unsupported content negotiation defined in header of Accept, Accept-Encoding or Accept-Language)
 
 * 415: Unsupported Media Type (for request with unsupported format defined in header of Content-Type or Centent-Encoding)
+
+* 417: Expectation Failed (for the server cannot meet the expectation set in HTTP request header Expect, for example, Expect: 100-continue with too large file)
 
 ### 5xx: server error
 
