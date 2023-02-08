@@ -1,23 +1,27 @@
-### Intro
+## Intro
 
-### Azure Service Bus
+## Azure Service Bus
 
-**Queues**
+### Queues
 
 It is a multi-tenant message broker which offers Platform-as-a-Service (PaaS) so you do not need to worry about the lower infrastructure issues. For basic message concepts, please see more details in [message queue](message-queue).
 
-**Topics**
+### Topics
 
 You can use topics to send/receive messages in publish/subscribe pattern. It delivers the message in pull mode. 
 
-### Azure Storage
+## Azure Storage
 
-1. Blob Storage
+### Blob Storage Types
 * Block Blob
 * Append Blob
 * Page Blob
 
-2. File Storage
+### Authentication
 
-### References
+Azure recommends to use passwordless approach of DefaultAzureCredential instead of account access key to avoid key exposure. 
+
+## File Storage
+
+## References
 * https://learn.microsoft.com/en-us/java/api/overview/azure/storage-blob-readme?view=azure-java-stable
