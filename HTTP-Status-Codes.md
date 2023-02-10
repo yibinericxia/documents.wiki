@@ -37,4 +37,10 @@ may need to clear the browser/DNS cache data, or disable browser extensions
 
 ### 5xx: server error
 
+* 500: Internal Server Error
+
+* 502: Bad Gateway
+
+* 504: Gateway Timeout
+
 
