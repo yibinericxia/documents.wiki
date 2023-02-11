@@ -6,24 +6,25 @@
 
 * 200: OK
 
-* 201: Created (for POST method)
+* 201: Created (for POST method which has created resource successfully)
 
-* 202: Accepted (for asynchronous/batch processing)
+* 202: Accepted (return with information to check the status of asynchronous task/batch processing)
+
+* 204: No Content (the server has fulfilled the request successfully with no entity returned)
 
 ### 3xx: redirect
 
-* 301: Permanet Redirect
+* 301: Moved Permanently (for GET / HEAD permanent redirect)
 
-* 302: Temporary Redirect
+* 302: Found (temporary redirect)
 
-* 304: Not modified
-may need to clear the browser/DNS cache data, or disable browser extensions
+* 304: Not modified (may need to clear the browser/DNS cache data, or disable browser extensions)
 
 ### 4xx: client error
 
 * 400: Bad Request
 
-* 401: Unauthorized (for user invalid credentials)
+* 401: Unauthorized (for invalid user credentials)
 
 * 403: Forbidden (for user lack of privileges to access the resource)
 
@@ -31,7 +32,7 @@ may need to clear the browser/DNS cache data, or disable browser extensions
 
 * 406: Not Acceptable (for request with unsupported content negotiation defined in header of Accept, Accept-Encoding or Accept-Language)
 
-* 415: Unsupported Media Type (for request with unsupported format defined in header of Content-Type or Centent-Encoding)
+* 415: Unsupported Media Type (for request with unsupported format defined in header of Content-Type or Content-Encoding)
 
 * 417: Expectation Failed (for the server cannot meet the expectation set in HTTP request header Expect, for example, Expect: 100-continue with too large file)
 
