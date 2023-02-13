@@ -42,6 +42,8 @@
 
 * 502: Bad Gateway
 
+* 503: Service Unavailable (server might be down or overloaded)
+
 * 504: Gateway Timeout
 
 
