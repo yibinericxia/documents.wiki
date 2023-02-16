@@ -1,5 +1,8 @@
 ## Design Considerations 
 
+### Security-first API driven Design
+The current design trend is shifted from service-centered monolith to data-centered microservices and data security is becoming the most challenging task, we suggest the security first and API driven design methodology for all the design.
+
 ### The Twelve Factor App Methodology
 
 The [Twelve Factor App](https://12factor.net) is a set of well-known practices for companies to design and build SaaS apps with considerations of portability, scalability and resilience
