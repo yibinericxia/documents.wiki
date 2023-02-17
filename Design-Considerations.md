@@ -1,7 +1,7 @@
 ## Design Considerations 
 
-### Security-first API-driven Design
-The current design trend is shifted from service-centered monolith to data-centered microservices and data security is becoming the most challenging task, we suggest the security first and API driven design methodology for all the design.
+### Security-first Event-driven Design
+The design trend has already be shifted from service-centered monolith to data-centered microservices and data security is becoming the most challenging task, we suggest the security first and event driven design methodology for the most designs.
 
 ### The Twelve Factor App Methodology
 
