@@ -13,7 +13,7 @@ For the monolith code with the MVC design pattern, it will be easier to migrate 
 * service: business logic processing
 * data access: repository/DAO
 
-DTOs are for presentation to retrieve resources aggregated from the related services to reduce HTTP requests. Services conduct operations on Entity objects which maps tables stored in data access.
+DTOs are for presentation to retrieve resources aggregated from the related services to reduce HTTP requests. Services will use data access layer to conduct operations on Entity objects which maps database table contents.
 
 ### Database consideration
 
