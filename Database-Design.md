@@ -3,7 +3,7 @@
 ### Primary ID
 The common way to use numerical sequence as primary id which is managed by database. For a clustered database and other horizontal scale sequence generator, coordination among all the nodes are required and that may impact the performance.
 
-UUID becomes popular due to its global uniqueness. It has 5 segments and its size is 4 times larger than a sequence. Hibernate 4 and JPA 3.1 above provides UUID generation strategies, such as @GeneratedValue(strategy = GenerationType.UUID) in JPA, @GenericGenerator(name = "UUID", strategy = "org.hibernate.id.UUIDGenerator") or @UuidGenerator(style = Style.TIME) which is based on IP & timestamp in Hibernate.
+UUID becomes popular due to its global uniqueness. It has 5 segments and its size is 4 times larger than a sequence. Hibernate 4 and JPA 3.1 above provides UUID generation strategies, such as @GeneratedValue(strategy = GenerationType.UUID) in JPA, @GenericGenerator(name = "UUID", strategy = "org.hibernate.id.UUIDGenerator") or @UuidGenerator(style = Style.RANDOM/AUTO/TIME) which is based on IP & timestamp in Hibernate.
 
 ### Database Integrity
 
