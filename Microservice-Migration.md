@@ -10,8 +10,10 @@ How to divide the domains into different service components are critical.
 
 For the monolith code with the MVC design pattern, it will be easier to migrate into 3 layer microservice architecture consisting of the following:
 * presentation: API & Controller
-* service: DTO & business logic processing
-* data access: entity and repository/DAO
+* service: business logic processing
+* data access: repository/DAO
+
+DTOs are for presentation to retrieve resources aggregated from the related services to reduce HTTP requests. Services conduct operations on Entity objects which maps tables stored in data access.
 
 ### Database consideration
 
