@@ -3,17 +3,23 @@
 ### Popular application associated types
 * application/json
 * application/javascript
-* application/octet-stream
-* application/pdf
 * application/xhtml+xml
 * application/xml
+* application/pdf
 * application/zip
+* application/octet-stream (the default for unreadable)
 ...
 
-### Popular audio associated types
-* audio/mpeg
-* audio/x-ms-wma
-* audio/x-wav
+### Popular readable text types
+* text/css
+* text/csv
+* text/xml
+* text/plain (the default for readable)
+
+### Popular Multipart associated types
+* multipart/alternative
+* multipart/form-data
+* multipart/mixed
 
 ### Popular image associated types
 * image/gif
@@ -22,16 +28,10 @@
 * image/tiff
 * image/x-icon
 
-### Popular Multipart associated types
-* multipart/alternative
-* multipart/form-data
-* multipart/mixed
-
-### Text
-* text/css
-* text/csv
-* text/plain
-* text/xml
+### Popular audio associated types
+* audio/mpeg
+* audio/x-ms-wma
+* audio/x-wav
 
 ### Video
 * video/mpeg
