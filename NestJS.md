@@ -1,5 +1,5 @@
 ### Introduction
-Nest (NestJS) is a framework based on Node.js for building server-side application with the architecture inspired by Angular. If you are familiar with the [Spring](spring) framework, it should be quite easy to understand its annotation and design structure.
+Nest (NestJS) is a framework based on Node.js for building server-side application with the architecture inspired by [Angular](https://angular.io/). If you are familiar with Angular & [Spring](spring) framework, it should be quite easy to understand its annotation and design structure.
 
 ### Useful packages
 1. @nestjs/config: a package (using dotenv internally) provides ConfigModule & ConfigService for configuration management 
