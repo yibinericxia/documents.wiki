@@ -3,8 +3,9 @@ Nest (NestJS) is a framework based on Node.js for building server-side applicati
 
 ### Useful packages
 1. @nestjs/config: a package (using dotenv internally) provides ConfigModule & ConfigService for configuration management 
-2. @nestjs/graphql: 
-3. @nestjs/event-emitter:
+2. @nestjs/passport: a package for authentication
+2. @nestjs/graphql: a package for GraphQL
+3. @nestjs/event-emitter:a package for events
 4. @nestjs/swagger: see below
 
 ### API documentation
