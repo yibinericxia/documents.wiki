@@ -1,6 +1,7 @@
 ### 1xx: informational request
 
 * 100: Continue (everything so far is OK and the client should continue with the request or ignore if if finished)
+* 101: Switching Protocols (for example upgraded to websocket specified in the request header, as well as in the response header)
 
 ### 2xx: successful request
 
