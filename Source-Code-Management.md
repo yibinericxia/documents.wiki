@@ -1,3 +1,5 @@
+## Overview
+
 ### Branching Strategy
 
 The branching is based on JIRA type and has its own environment for consideration. The master branch is the central one which all other branches are coordinated. Developers need to create a branch along with a draft PR for daily changes to avoid lost.
@@ -10,3 +12,11 @@ The branching is based on JIRA type and has its own environment for consideratio
 | prod bug | ticket/$JIRA-ID | release/$yyyy-$mm-$dd | CERT |
 | releases | release/$yyyy-$mm-$dd | master (auto reverse merge) | CERT & Prod |
 
+## SCM Tools/Platforms
+
+### Github
+
+Github Copilot
+
+References:
+* https://github.com/features/copilot
