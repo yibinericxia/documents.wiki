@@ -33,6 +33,8 @@
 
 * 406: Not Acceptable (for request with unsupported content negotiation defined in header of Accept, Accept-Encoding or Accept-Language)
 
+* 409: Conflict (for a conflict in the request with the current state of the resource)
+
 * 415: Unsupported Media Type (for request with unsupported format defined in header of Content-Type or Content-Encoding)
 
 * 417: Expectation Failed (for the server cannot meet the expectation set in HTTP request header Expect, for example, Expect: 100-continue with too large file)
