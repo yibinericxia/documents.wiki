@@ -17,9 +17,11 @@
 
 * 301: Moved Permanently (for GET / HEAD permanent redirect)
 
-* 302: Found (temporary redirect)
+* 302: Found (temporary redirect by server to prevent search engine from updating the address, good for the method GET/HEAD)
 
 * 304: Not modified (may need to clear the browser/DNS cache data, or disable browser extensions)
+
+* 307: Temporary Redirect (by browser to preserve the method like POST)
 
 ### 4xx: client error
 
