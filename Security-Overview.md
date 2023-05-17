@@ -44,6 +44,10 @@ An HTTP session store user information for multiple HTTP requests as each one is
 ```
 > Do not expose stack trace info in your error message to the user
 
+### Config Servlet
+We can define servlet in web.xml and use servlet-mapping to control the access with url-pattern.
+
+
 ### OAuth2
 
 ### Types
