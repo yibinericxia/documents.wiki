@@ -1,6 +1,7 @@
 ### Migration
 * [Migration to Microservice](microservice-migration)
 * [Database Migration](database-migration)
+* [Spring Boot Migration](spring-boot-migration)
 
 ### Microservice
 * [API](microservice-api)
