@@ -58,3 +58,10 @@ Map<String, Object> errorAttributeMap = errorAttributes.getErrorAttributes(reque
 WebRequest webRequest = new ServletWebRequest(httpServletRequest);
 Map<String, Object> errorAttributeMap = errorAttributes.getErrorAttributes(webRequest, includeStackTrace);
 ```
+
+### Migration from 2.x to 3.x
+Please check your spring boot version and upgrade it to the 2.7.x first before migrating it to 3.x. 
+
+### References
+* https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.0-Migration-Guide
+* https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.0-Migration-Guide
