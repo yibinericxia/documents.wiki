@@ -1,6 +1,6 @@
 ## Introduction
 
-### WordPress Overview
+### Traditional WordPress
 
 WordPress is a legacy CMS (Content Management System) originally for blogs with the underlying architecture of PHP. With more plugins and templates built by the community, such as subscription form, payment, on-page SEO, etc, now it can be also used for business portfolios, eCommerce, even mobile apps.
 
@@ -10,7 +10,8 @@ Traditional WordPress is a monolith system which integrates everything tightly. 
 
 ## Traditional WordPress to Headless WordPress
 
-### Headless WordPress decouples frontend and backend with the WordPress' REST API, so the frontend could be built in React, VueJS, Angular, etc.
+### Headless WordPress 
+Headless WordPress decouples frontend and backend with the WordPress' REST API, so the frontend could be built in React, VueJS, Angular, etc.
 
 ### Drawbacks of Headless WordPress 
 Not all used plugins provide the REST API for the frontend to use. 
