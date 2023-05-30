@@ -2,6 +2,7 @@
 * [Migration to Microservice](microservice-migration)
 * [Database Migration](database-migration)
 * [Spring Boot Migration](spring-boot-migration)
+* [WordPress Migration](wordpress-migration)
 
 ### Microservice
 * [API](microservice-api)
