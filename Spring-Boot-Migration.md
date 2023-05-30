@@ -9,6 +9,12 @@ spring-boot-gradle-plugin: 1.3.x
 plugin: org.springframework.boot
 spring-boot-gradle-plugin: 1.5.22.RELEASE
 ```
+* application properties
+```
+spring.resources.cache.cachecontrol.*=xxx
+=>
+spring.web.resources.cache.cachecontrol.*=xxx
+```
 
 The following is the list of changes for 2.x migration:
 * Sort & PageRequest
@@ -22,14 +28,16 @@ Sort sort = Sort.by(direction, properties);
 PageRequest pr = PageRequest.of(page, size, sort);
 ```
 
-* Repository save(recordList), delete()
+* Repository related methods: findOne(id), findAll(ids), save(recordList), delete()
 ```
 repo.findOne(id);
+repo.findAll(ids);
 repo.save(recordList);
 repo.delete(id);
 repo.delete(recordList);
 =>
 repo.findById(id);
+repo.findAllById(ids);
 repo.saveAll(recordList);
 repo.deleteById(id);
 repo.deletetAll(recordList);
