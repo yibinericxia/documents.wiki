@@ -4,6 +4,23 @@ Use Docker
 
 Use embedded runtime database
 
+### Custom Sequence Generator Test
+We can use H2 memeory db for testing. There are two options: 1) use hibernate.cfg.xml 2) use the hibernate property file
+* Use hibernate.cfg.xml under resources/ for H2 database configuration
+```
+```
+Along with hibernate.cfg.xml, we can have a simple code below:
+```
+```
+ 
+* Use the hibernate property file, such as hibernate-test.properties
+```
+```
+We will retrieve properties from the file and configure them:
+```
+```
+
+
 ### JDBC Tuning
 In Apache Tomcat application server the following attributes for JDBC connection pool need to be adjusted for performance
 * initialSize: the initial size of connections when the connection pool starts
