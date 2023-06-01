@@ -1,6 +1,6 @@
 ### Unit Test
 
-For Spring Boot project, the JUnit package may be needed
+For Spring Boot project, the JUnit package may be needed, such as the following in Gradle project
 ```
 testCompile 'org.junit.jupiter:junit-jupiter:5.9.2'
 ```
