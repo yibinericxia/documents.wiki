@@ -1,5 +1,16 @@
 ### Unit Test
 
+For Spring Boot project, the JUnit package may be needed
+```
+testCompile 'org.junit.jupiter.junit.jupiter:5.9.0'
+```
+with a task
+```
+tasks.withType(Test) {
+   useJUnitPlatform()
+}
+```
+
 ### End-to-end Test
 
 ### Test Coverage
