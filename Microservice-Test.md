@@ -2,7 +2,7 @@
 
 For Spring Boot project, the JUnit package may be needed
 ```
-testCompile 'org.junit.jupiter:junit-jupiter:5.9.0'
+testCompile 'org.junit.jupiter:junit-jupiter:5.9.2'
 ```
 with a task
 ```
