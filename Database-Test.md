@@ -5,7 +5,7 @@ Use Docker
 Use embedded runtime database
 
 ### Custom Sequence Generator Test
-We can use H2 memeory db for testing. There are two options: 1) use hibernate.cfg.xml 2) use the hibernate property file
+We can use H2 in-memory db for testing. There are two options: 1) use hibernate.cfg.xml 2) use the hibernate property file
 * Use hibernate.cfg.xml under resources/ for H2 database configuration
 ```
 <?xml version="1.0" encoding="UTF-8"?>
