@@ -62,6 +62,21 @@ Map<String, Object> errorAttributeMap = errorAttributes.getErrorAttributes(webRe
 ### Migration from 2.x to 3.x
 Please check your spring boot version and upgrade it to the 2.7.x first before migrating it to 3.x. 
 
+### Hibernate from 4.x to 5.x
+SequenceGenerator needs to be placed by SequenceStyleGenerator
+```
+@SequenceGenerator(name = "THE_TABLE_GENERATOR", sequenceName = "SEQ_THE_TABLE", allocationSize = x)
+=>
+@GenericGenerator(
+   name = "THE_TABLE_GENERATOR",
+   strategy = "org.hibernate.id.enhanced.SequenceStyleGenerator",
+   parameters = {
+      @Parameter(name = "sequence_name", value = "SEQ_THE_TABLE"),
+      @Parameter(name = "increment_size", value = "x")
+   }
+)
+```
+
 ### References
 * https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.0-Migration-Guide
 * https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.0-Migration-Guide
