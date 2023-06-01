@@ -63,7 +63,7 @@ Map<String, Object> errorAttributeMap = errorAttributes.getErrorAttributes(webRe
 Please check your spring boot version and upgrade it to the 2.7.x first before migrating it to 3.x. 
 
 ### Hibernate from 4.x to 5.x
-SequenceGenerator needs to be placed by SequenceStyleGenerator
+SequenceGenerator needs to be placed by SequenceStyleGenerator (normally the default allocation size is 50)
 ```
 @SequenceGenerator(name = "THE_TABLE_GENERATOR", sequenceName = "SEQ_THE_TABLE", allocationSize = x)
 =>
