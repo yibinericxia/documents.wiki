@@ -12,6 +12,7 @@ The common Spring Boot starter dependencies are as follows:
 * spring-boot-starter-security
 * spring-boot-starter-actuator
 * spring-boot-starter-test
+
 To find out the underlined Spring Framework dependencies, we can check the compile dependencies in [maven repository](https://mvnrepository.com/artifact/org.springframework.boot)
 
 Spring Boot uses only Servlet 3 features to bootstrap an application.
@@ -37,5 +38,6 @@ If we just need a simple error response, such as 404, we could use @ResponseStat
 
 
 ### References
-* 
+* https://docs.spring.io/spring-framework/reference/
+* https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/
 * https://docs.spring.io/spring-boot/docs/current/reference/html/dependency-versions.html
