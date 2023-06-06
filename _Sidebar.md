@@ -27,6 +27,9 @@
 * [Nginx APIM](nginx-apim)
 * [Kong Gateway](kong-gateway)
 
+### Test Automation
+* [E2E Testing](e2e-testing)
+
 ### CI/CD
 * [Automation](automation)
 * [SCM](source-code-management)
