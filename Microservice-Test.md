@@ -83,3 +83,10 @@ and plugins can be defined as follows:
 </plugin>
 ```
 The metrics report is in target/site/jacoco/index.html.
+
+### Performance
+
+Use Grafana to get prometheus metrics data, such as CPU and memory usage, bandwidth, network, etc, to see if horizontal and/or vertical scale needed for performance issue.
+
+### References
+* https://grafana.com/
