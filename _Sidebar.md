@@ -27,7 +27,8 @@
 * [Nginx APIM](nginx-apim)
 * [Kong Gateway](kong-gateway)
 
-### Test Automation
+### Test and its Automation
+* [Performance Testing](performance-testing)
 * [E2E Testing](e2e-testing)
 
 ### CI/CD
