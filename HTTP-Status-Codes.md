@@ -31,7 +31,9 @@
 
 * 403: Forbidden (for user lack of privileges to access the resource)
 
-* 404: Not found (for non-existing resource, or no permission to resource for security)
+* 404: Not Found (for non-existing resource, or no permission to resource for security)
+
+* 405: Method Not Allowed (the method is not supported although the server knows the request, such as PUT instead of POST)
 
 * 406: Not Acceptable (for request with unsupported content negotiation defined in header of Accept, Accept-Encoding or Accept-Language)
 
