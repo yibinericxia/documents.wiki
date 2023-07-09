@@ -5,6 +5,40 @@ The common way to use numerical sequence as primary id which is managed by datab
 
 UUID becomes popular due to its global uniqueness. It has 5 segments and its size is 4 times larger than a sequence. Hibernate 4 and JPA 3.1 above provides UUID generation strategies, such as @GeneratedValue(strategy = GenerationType.UUID) in JPA, @GenericGenerator(name = "UUID", strategy = "org.hibernate.id.UUIDGenerator") or @UuidGenerator(style = Style.RANDOM/AUTO/TIME) which is based on IP & timestamp in Hibernate.
 
+### Timestamp
+Consideration:
+* the application uses different database in different environment?
+* multiple applications use the single database?
+
+#### Database
+```
+@COLUMN(name = "created_date", columnDefinition = "TIMESTAMP DEFAULT CURRENT_TIMESTAMP)"
+private Timestamp createdDate;
+```
+
+#### Use Hibernate with the VM timestamp like below:
+```
+@CreationTimestamp
+@Temporal(TemporalType.TIMESTAMP)
+@COLUMN(name = "created_date", nullable = false)
+private Date createdDate;
+
+@UpdateTimestamp
+@Temporal(TemporalType.TIMESTAMP)
+@COLUMN(name = "updated_date")
+private Date updatedDate;
+```
+
+#### TypeScript
+```
+export interface MyEntity {
+   
+  CREATED_DATE: Date,
+  UPDATED_DATE: Date,
+  ...
+}
+```
+
 ### Database Integrity
 
 #### Integrity Constraints
