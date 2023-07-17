@@ -51,16 +51,21 @@ Use GitHub Actions to automatically generate JSON schemas and OpenAPI documentat
 
 ## Validation & Test
 
-Functional Testing
+Functional Testing Automation
 * Query parameter validation
 * Request body validation
 * Output validation
-* Feature confirmation
+* Feature coverage
 
 Non-functional Testing
 * Performance
 * Usability
 * Liability
+
+Security Testing
+* Authorization
+* Authentication (RBAC)
+* Please refer [this](security-overview) for more details
 
 Test using [Postman](https://www.postman.com/automated-testing/)
 
