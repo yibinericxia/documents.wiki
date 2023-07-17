@@ -24,6 +24,8 @@ Data formats
 * PHP
 * Text
 
+### Status code
+The status code of the API response is very important, especially when an error happens. Please refer [here](http-status-codes) for details.
 
 ### Security
 Use Authorization via the following ways:
@@ -31,6 +33,8 @@ Use Authorization via the following ways:
 * OAuth 2
 * JWT Bearer
 * API Key
+
+Web API should use POST instead of GET to avoid cacheing and limitations on GET
 
 ### resource mapping
 
