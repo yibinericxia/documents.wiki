@@ -1,3 +1,6 @@
+* CSRF: Cross-Site Request Forgery
+* DoS: Denial of Service
+* XSS: Cross-Site Scripting
 * PCI-DSS: Payment Card Industry Data Security Standard
 * CMMC: Cybersecurity Maturity Model Certifications
 * XXE: XML External Entities
