@@ -52,7 +52,7 @@ We can define servlet in web.xml and use servlet-mapping to control the access w
 
 ### Types
 * [CSRF](csrf)
-* [Dos](dos)
+* [DoS](dos)
 * [XSS](xss)
 
 ### Tools
