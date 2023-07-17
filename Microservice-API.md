@@ -27,7 +27,7 @@ Data formats
 ### Security
 Use Authorization via the following ways:
 * Bearer Token
-* OAuth 2
+* OAuth
 * JWT Bearer
 * API Key
 
@@ -36,10 +36,10 @@ Web API should use POST instead of GET to avoid cacheing and limitations on GET
 ### Resource mapping
 
 ### Flexibility
-* Easy to use 
-* Easy to debug
-The status code of the API response is very important, especially when an error happens. Please refer [here](http-status-codes) for details.
-* Support multiple platforms including Web, Mobile, IoT
+* Easy to use including being consistent and logical
+* Allow to search/sort and limit data by pagination
+* Easy to debug with the [status code](http-status-codes)
+* Support multiple platforms including Cloud, Mobile, IoT
 
 ## API Documentation
 
