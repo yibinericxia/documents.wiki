@@ -51,7 +51,8 @@ We can define servlet in web.xml and use servlet-mapping to control the access w
 ### OAuth2
 
 ### Types
-
+* [CSRF](csrf)
+* [Dos](dos)
 * [XSS](xss)
 
 ### Tools
@@ -59,9 +60,6 @@ We can define servlet in web.xml and use servlet-mapping to control the access w
 * BurpSuite
 * Metasploit
 
-### Acronyms
-* CSRF: Cross-Site Request Forgery
-* XSS: Cross-Site Scripting
 
 ### Others
 * [Microservice Security](microservice-security)
