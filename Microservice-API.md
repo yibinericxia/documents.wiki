@@ -1,6 +1,6 @@
 ## API Design
 
-There are two popular API specifications: 1) [OpenAPI Specification](https://www.openapis.org/) (OAS) also known as Swagger and 2) [Restful API Modeling Language](https://raml.org/) (RAML). The former has more users than the latter. API-first & Security-first design consists of the following important aspects:
+There are two popular API specifications: 1) [OpenAPI Specification](https://www.openapis.org/) (OAS) also known as Swagger and 2) [Restful API Modeling Language](https://raml.org/) (RAML). The former has more users than the latter. API-first & Security-oriented design consists of the following important aspects:
 
 ### Versioning
 1. Use /v1/ or /api/v1/ as a base url in the server url path in front of the resource endpoint
@@ -16,6 +16,21 @@ There are two popular API specifications: 1) [OpenAPI Specification](https://www
 3. Pay attention to the difference between POST (non-idempotent) and PUT (idempotent). See the [link](https://restfulapi.net/rest-put-vs-post) for details.
 
 ### data-centered
+Data formats
+* JSON
+* XML
+* RSS
+* HTML
+* PHP
+* Text
+
+
+### Security
+Use Authorization via the following ways:
+* Bearer Token
+* OAuth 2
+* JWT Bearer
+* API Key
 
 ### resource mapping
 
