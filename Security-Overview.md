@@ -50,7 +50,7 @@ We can define servlet in web.xml and use servlet-mapping to control the access w
 
 ### OAuth2
 
-### Types
+### Common Security Vulnerability Types
 * [CSRF](csrf)
 * [DoS](dos)
 * [XSS](xss)
