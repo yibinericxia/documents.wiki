@@ -35,8 +35,8 @@ Web API should use POST instead of GET to avoid cacheing and limitations on GET
 
 ### Resource mapping
 
-### Flexibility
-* Easy to use including being consistent and logical
+### Usability & Flexibility
+* Easy to comprehend and use including being consistent and logical
 * Allow to search/sort and limit data by pagination
 * Easy to debug with the [status code](http-status-codes)
 * Support multiple platforms including Cloud, Mobile, IoT
