@@ -24,7 +24,7 @@ Data formats
 * PHP
 * Text
 
-### Security
+### Security & Monitoring
 Use Authorization via the following ways:
 * Bearer Token
 * OAuth
@@ -36,6 +36,7 @@ Web API should use POST instead of GET to avoid cacheing and limitations on GET
 ### Resource mapping
 
 ### Usability & Flexibility
+* Catalog APIs into clean categories 
 * Easy to comprehend and use including being consistent and logical
 * Allow to search/sort and limit data by pagination
 * Easy to debug with the [status code](http-status-codes)
