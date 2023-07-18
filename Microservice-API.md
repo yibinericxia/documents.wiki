@@ -31,7 +31,7 @@ Use Authorization via the following ways:
 * JWT Bearer
 * API Key
 
-Web API should use POST instead of GET to avoid cacheing and limitations on GET
+Web API should use POST instead of GET for sensitive data to avoid caching, storing in browser history and limitations on data
 
 ### Resource mapping
 
