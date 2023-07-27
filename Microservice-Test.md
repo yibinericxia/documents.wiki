@@ -89,7 +89,7 @@ The metrics report is in target/site/jacoco/index.html.
 Use Grafana to get prometheus metrics data, such as CPU and memory usage, bandwidth, network, etc, to see if horizontal and/or vertical scale needed for performance issue.
 
 ### Debugging
-If the service stops processing and the dump of stack trace from "kill -3" may be helpful for root cause analysis of a java application.
+If the service stops processing, the dump of stack trace from "kill -3" can be helpful for root cause analysis of a java application.
 
 ### References
 * https://grafana.com/
