@@ -37,6 +37,8 @@
 
 * 406: Not Acceptable (for request with unsupported content negotiation defined in header of Accept, Accept-Encoding or Accept-Language)
 
+* 408: Request Timeout (it indicates network latency due to slow-connection/heavy-traffic at client side or server being too busy with misconfiguration at server side)
+
 * 409: Conflict (for a conflict in the request with the current state of the resource)
 
 * 415: Unsupported Media Type (for request with unsupported format defined in header of Content-Type or Content-Encoding)
@@ -51,7 +53,7 @@
 
 * 503: Service Unavailable (server might be down or overloaded)
 
-* 504: Gateway Timeout
+* 504: Gateway Timeout (it indicates the gateway/proxy did not receive timely response due to heavy traffic from upstream server thus could not complete the request)
 
 ### Reference
 1. https://www.rfc-editor.org/rfc/rfc7231
