@@ -41,6 +41,8 @@
 
 * 409: Conflict (for a conflict in the request with the current state of the resource)
 
+* 413: Request Entity Too Large (when payload size exceeds the server file size limit)
+
 * 415: Unsupported Media Type (for request with unsupported format defined in header of Content-Type or Content-Encoding)
 
 * 417: Expectation Failed (for the server cannot meet the expectation set in HTTP request header Expect, for example, Expect: 100-continue with too large file)
