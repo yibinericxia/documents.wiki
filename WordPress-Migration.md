@@ -38,4 +38,4 @@ Migration Steps
 Tools -> Site Health
 
 ### WP REST API
-check yourwebsite.com/wp-json to see if any json results are returned. If not, check your Settins -> Permalinks to see if it needs to be changed to "Post name" or "Custom Structure".
+Check yourwebsite.com/wp-json/ or yourwebsite.com/index.php?rest_route=/ to see if any json data are returned. If not, check your Settings -> Permalinks to see if it needs to use "Post name" or "Custom Structure".
