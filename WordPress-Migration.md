@@ -32,4 +32,10 @@ Migration Steps
 * Prepare content data
 * Import data
 
+## Debugging
 
+### Tools
+Tools -> Site Health
+
+### WP REST API
+check yourwebsite.com/wp-json to see if any json results are returned. If not, check your Settins -> Permalinks to see if it needs to be changed to "Post name" or "Custom Structure".
