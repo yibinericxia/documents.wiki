@@ -40,12 +40,12 @@ Tools -> Site Health
 
 ### Frontend 
 
-* package.json 
+package.json 
 
-Check "homepage" entry
+* Check "homepage" entry
 
 ### WP REST API
 
-* 404 on api calls
+404 on api calls
 
-Check yourwebsite.com/wp-json/ or yourwebsite.com/index.php?rest_route=/ to see if any json data are returned. If not, check your Settings -> Permalinks to see if it needs to use "Post name" or "Custom Structure".
+* Check yourwebsite.com/wp-json/ or yourwebsite.com/index.php?rest_route=/ to see if any json data are returned. If not, check your Settings -> Permalinks to see if it needs to use "Post name" or "Custom Structure".
