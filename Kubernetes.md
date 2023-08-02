@@ -29,3 +29,10 @@ api:
     type: ClusterIP
     headlessPort: 5701 # for Hazelcast
 ```
+
+### Secret
+
+Generate secret for your credential string, such as username, password, etc:
+```
+echo -n your-credential-string | base64 -w0
+```
