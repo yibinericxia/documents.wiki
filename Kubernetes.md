@@ -1,7 +1,9 @@
+## Service
+
 ### Service Types
 
 There are 3 service types
-* ClusterIP: expose the service on cluster-internal IP address
+* ClusterIP: expose the service on cluster-internal IP address and it is the default service type
 * NodePort: expose the service via a static port on a node
 * LoadBalancer: expose the service via an external load balancer
 
@@ -30,8 +32,12 @@ api:
     headlessPort: 5701 # for Hazelcast
 ```
 
-### Secret
+## ConfigMap & Secret
 
+### ConfigMap
+URL mapping
+
+### Secret
 Generate secret for your credential string, such as username, password, etc:
 ```
 echo -n your-credential-string | base64 -w0
