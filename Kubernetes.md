@@ -32,13 +32,30 @@ api:
     headlessPort: 5701 # for Hazelcast
 ```
 
-## ConfigMap & Secret
-
-### ConfigMap
-URL mapping
+## Secret & ConfigMap
 
 ### Secret
 Generate secret for your credential string, such as username, password, etc:
 ```
 echo -n your-credential-string | base64 -w0
 ```
+and use it in secretKeyRef section:
+```
+valueFrom:
+  secretKeyRef:
+    name: 
+    key: 
+```
+
+### ConfigMap
+
+URL mapping
+
+
+```
+valueFrom:
+  configMapKeyRef:
+    name: 
+    key: 
+```
+
