@@ -1,7 +1,7 @@
 ### Frontend
 * [React](frontend-react)
 * [Angular](frontend-angular)
-* [VueJS](frontend-vuejs)
+* [Vue](frontend-vue)
 
 ### Microservice
 * [API](microservice-api)
