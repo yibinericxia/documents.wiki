@@ -13,7 +13,7 @@
 > * merge -> insert on conflict
 > * PL/SQL -> PL/pgSQL
 > * substr/dbms_lob.substr() -> substr()
-> * use quotes on table/column names for case-sensitive issue as Postgres converts all names into lowercase by default. Better to make table/column names case insensitive.
+> * use quotes on table/column names for case-sensitive cases. By default Oracle converts all names into uppercase and Postgres converts them into lowercase, so it is better to make table/column names case insensitive without quotes.
 
 3. Java PreparedStatement & ResultSet methods during Oracle CLOB/BLOB -> Postgres TEXT/BYTEA
 > * Clob -> InputStream in DTO class (or String with columnDefinition = "TEXT" in Entity class) & Reader for the input stream (or string)
