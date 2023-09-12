@@ -43,11 +43,15 @@ export interface MyEntity {
 
 #### Integrity Constraints
 
+Some constraints, such as the primary key constraint, unique constraint, referential constraint, have its corresponding indexes created automatically by database system to enforce the constraints, so do not create index for those constraints. For the id column which should be the primary id with the missing primary key constraint, do not created the unique index to fix the issue. Instead add the primary key constraint so that that constraint gets dropped and its unique index gets dropped automatically.
+
 The following integrity constraints types need considerations:
 
 * Entity Integrity
 
-PK for table cannot be null and should be unique. If sequence is used, its cache size should also need consideration
+PK for table cannot be null and should be unique. If sequence is used, its cache size should also need consideration. Please see the above section on Primary ID
+
+Any unique constraint on columns will have its unique index created automatically by the database server. 
 
 * Referential Integrity
 
