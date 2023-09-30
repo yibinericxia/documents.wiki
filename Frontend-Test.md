@@ -1,3 +1,6 @@
+### Cucumber
+BDD
+
 ### Selenium
 
 ### Cypress
@@ -7,6 +10,11 @@ e2e testing
 
 Configuration
 * .env 
+
+Visual Testing via screenshot comparison
+It uses pixelmatch libray
+
+Text comparison
 
 ### References
 * https://docs.cypress.io/
