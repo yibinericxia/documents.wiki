@@ -14,8 +14,3 @@ OpenAPI
 
 ## E2E Testing
 
-### Selenium
-
-### References
-* https://docs.cypress.io/
-* https://www.selenium.dev/documentation/
