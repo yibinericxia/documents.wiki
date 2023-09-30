@@ -14,3 +14,4 @@ OpenAPI
 
 ## E2E Testing
 
+Please refer [playwright](https://github.com/yibinericxia/documents/wiki/Frontend-Test#playwright) for details
