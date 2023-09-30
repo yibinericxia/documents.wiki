@@ -1,6 +1,6 @@
 ## Frontend Testing
 
-### Cypress
+Please refer [this](frontend-test) for details.
 
 ## Backend Testing
 
