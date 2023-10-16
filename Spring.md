@@ -36,6 +36,13 @@ Always use ResponseEntity<> for rest API return object. We will need to define a
 
 If we just need a simple error response, such as 404, we could use @ResponseStatus to annotate our exception class which is derived from RuntimeException or HttpResonseException. This works even if the rest API does not return ResponseEntity.
 
+## Spring Boot Events
+
+### ApplicationReadyEvent
+This event occurs when the application completes initialization and is ready for service, so it is used for data processing or job handling.
+
+### ContextClosedEvent
+This event occurs when the applicationContext is closed, so it is used for data cleanup and job closing.
 
 ### References
 * https://docs.spring.io/spring-framework/reference/
