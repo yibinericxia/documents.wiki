@@ -1,7 +1,7 @@
 ## Relational Database
 
 ### Table Design
-The sensitive data can be decoupled from the rest in a way by being put in a separate table, thus its primary key can be referred in other tables or bridge tables. In this way, we can replace the sensitive data in its own table without affecting other tables.
+The sensitive data can be decoupled from the rest in a way by being put in a separate table, thus its primary key can be referred in other tables or bridge tables. In this way, we can replace the sensitive data in its own table without affecting other tables for testing or demo.
 
 ### Primary ID
 The common way to use numerical sequence as primary id which is managed by database. For a clustered database and other horizontal scale sequence generator, coordination among all the nodes are required and that may impact the performance.
