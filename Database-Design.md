@@ -42,6 +42,13 @@ export interface MyEntity {
 }
 ```
 
+### View and Materialized View
+View is a virtual copy of a table created by executing a SELECT query statement on columns of one or more tables, thus is always up-to-date. It is normally used when data has to be accessed infrequently, but data gets updated frequently.
+
+Materialized view is the content from a SELECT query like the normal view, but stored as a physical table, thus data access is faster than the normal view. It is used when data is to be accessed frequently and data in table not get updated on frequent basis.
+
+Views help to write clearer, more modular SQL code with proper access privileges for security.
+
 ### Database Integrity
 
 #### Integrity Constraints
