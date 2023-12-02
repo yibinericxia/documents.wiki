@@ -70,6 +70,7 @@
 * [Database Migration](database-migration)
 * [Spring Boot Migration](spring-boot-migration)
 * [WordPress Migration](wordpress-migration)
+* [Language Migration](language-migration)
 
 **Others**
 * [SAFe](scaled-agile-framework)
