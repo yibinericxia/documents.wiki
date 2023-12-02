@@ -8,6 +8,7 @@ Main techniques:
 1. Encryption
 
 2. Tokenization
+
 Non-algorithmic approach to map sensitive data to unique token in similar format but cannot be reversed via algorithm. 
 
 3. Masking
