@@ -8,7 +8,7 @@ Main techniques:
 1. Encryption
 
 2. Tokenization
-> Non-algorithmic approach to map sensitive data to unique token in similar format but cannot be reversed via algorithm. 
+> Non-algorithmic approach to map sensitive data to unique token in similar format but cannot be reversed via algorithm. For example, the customer name "John Smith" and his email "john.smith@email.com" could be mapped to "Bcd Fgh" and "bcd.fgh@zyx.com".
 
 3. Masking
 > Use fake data to mask original real sensitive data with data integrity, so it can be used for development, testing, training, even for public sharing. Data could of PII, such as credit card number of 16 digits need to pass checksum and the first 6 digits of BIN needs to be kept without masking.
