@@ -107,5 +107,23 @@ pipeline {
 }
 ```
 
+## Plugins
+### Common Plugins
+* Git
+* Java JDK
+* NodeJS
+* .NET SDK
+* Python
+* Gradle
+* Docker & Kubenetes
+* Pipeline
+* Blue Ocean
+* SonarQube
+
+### Useful Plugins
+* Maven Integration
+* Jira
+* Mailer
+
 ### Reference
 https://jenkins.io/doc/book/pipeline/jenkinsfile/
