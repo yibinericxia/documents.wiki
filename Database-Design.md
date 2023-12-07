@@ -20,7 +20,7 @@ The following table is not EAV
 | 2 | 101 | 2015 | 2 | 0.5 |
 | 2 | 102 | 2015 | 1 | 2 |
 | 2 | 102 | 2015 | 2 | 1 |
-| 2 | 102 | 2015 | 2 | 0 |
+| 2 | 102 | 2015 | 3 | 0 |
 
 which is different from the following table design 
 | id | employee_id | year | jan | feb | march |
