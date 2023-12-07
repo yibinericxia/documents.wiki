@@ -20,7 +20,7 @@ However, the following table is not EAV
 | 2 | 102 | 2015 | 1 | 2 |
 | 2 | 102 | 2015 | 2 | 1 |
 | 2 | 102 | 2015 | 3 | 0 |
-and it has much more advantages than the table below 
+and it has much more advantages than the table below even though you can use "union" or "unpivot" to transform data like the above
 | id | employee_id | year | jan | feb | march | april ... |
 | -- | -- | -- | -- | -- | -- | -- |
 | 1 | 101 | 2015 | 0 | 0.5 |  |  |
