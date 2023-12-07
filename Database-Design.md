@@ -1,10 +1,9 @@
 ## Relational Database
 
 ### Table Design
-How to model the real world and fit UX design logically and smoothly with data entities and relations/constraints requires experiences. Do not put different data types constrained differently into a single table just for easy lookup, and implement those constraint checks in the client applications. Try to analyze the data representation and relationship and how to control/manipulate data (even with SQL script for updating, importing and exporting) for table design. Data integration constraints rules should stay inside database, not applications.
+How to model the real world and map UX design logically and smoothly with data entities and relations/constraints requires experiences. Do not pile up different data types constrained differently into a single table just for easy lookup, and implement those constraint checks in applications. Analyze the data representation and relationship first, and evaluate efforts on how to control/manipulate data (even with SQL script for updating, importing and exporting). Data integration constraint rules should stay inside database, not applications.
 
-Please remember not to use the model of EAV (Entity-Attribute-Value) below for quick solution as no constraints can be applied to those values and the its data type must be varchar. The EAV model often put data and their metadata together and complex SQL query is often needed by using "group by" to retrieve meaningful resources. 
-
+Please remember not to use the model of EAV (Entity-Attribute-Value) below for quick solution as no constraints can be applied to those values and the its data type could be forced into "varchar". Since the EAV model often put data and their metadata together, complex SQL queries are often needed to retrieve meaningful resources. 
 | id | obj_id | attribute | value |
 | -- | -- | -- | -- |
 | 1 | 101 | action | create |
@@ -13,7 +12,7 @@ Please remember not to use the model of EAV (Entity-Attribute-Value) below for q
 | 4 | 701 | email | abc@mail.com |
 | 5 | 701 | first name | Joe |
 
-The following table is not EAV
+However, the following table is not EAV
 | id | employee_id | year | month | leave_days |
 | -- | -- | -- | -- | -- |
 | 1 | 101 | 2015 | 1 | 0 |
@@ -21,15 +20,13 @@ The following table is not EAV
 | 2 | 102 | 2015 | 1 | 2 |
 | 2 | 102 | 2015 | 2 | 1 |
 | 2 | 102 | 2015 | 3 | 0 |
+and it has much more advantages than the table below 
+| id | employee_id | year | jan | feb | march | april ... |
+| -- | -- | -- | -- | -- | -- | -- |
+| 1 | 101 | 2015 | 0 | 0.5 |  |  |
+| 2 | 102 | 2015 | 2 | 1 | 0 |  |
 
-which is different from the following table design 
-| id | employee_id | year | jan | feb | march |
-| -- | -- | -- | -- | -- | -- |
-| 1 | 101 | 2015 | 0 | 0.5 |  |
-| 2 | 102 | 2015 | 2 | 1 | 0 |
-
-
-Shared data and its lifecycle in database is usually longer than a particular application. Data compliance and security regulation also need to be considered besides its client applications. SQL server physical limitations and SQL query performance may also play an important role in table design. 
+Company data in database and its lifecycle are usually much longer than of applications. Data compliance and security need to be considered besides its usage in client applications. SQL server physical limitations and SQL query performance may also play an important role in table design. 
 
 The sensitive data can be decoupled from the rest in a way by being put in a separate table, thus its primary key can be referred in other tables or bridge tables. In this way, we can replace the sensitive data in its own table without affecting other tables for testing or demo. See [database security](database-security) for more data security solutions.
 
