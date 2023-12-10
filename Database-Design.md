@@ -1,9 +1,9 @@
 ## Relational Database
 
-### Table Design
-How to model the real world and map UX design logically and smoothly with data entities and relations/constraints requires experiences. Do not pile up different data types constrained differently into a single table just for easy lookup, and implement those constraint checks in applications. Analyze the data representation and relationship first, and evaluate efforts on how to control/manipulate data (even with SQL script for updating, importing and exporting). Data integration constraint rules should stay inside database, not applications.
+### Schema/Table Design
+How to model the real world and map UX design logically and smoothly with data entities and relations/constraints requires experiences. Do not pile up different data types constrained differently into a single table just for easy lookup, and implement those constraint checks in applications. Analyze and normalize the data representation and relationship first (especially many-to-many) using ER diagram, and evaluate efforts on how to control/manipulate data (also with SQL script for updating, importing and exporting). Data integration constraint rules should stay inside database, not applications.
 
-Please remember not to use the model of EAV (Entity-Attribute-Value) below for quick solution as no constraints can be applied to those values and the its data type could be forced into "varchar". Since the EAV model often put data and their metadata together, complex SQL queries are often needed to retrieve meaningful resources. 
+Please remember not to use the model of EAV (Entity-Attribute-Value) below for quick solution as no constraints can be applied to those values since the its data type is forced into "varchar". Since the EAV model often put data and their metadata together, complex SQL queries are often needed to retrieve meaningful resources. 
 | id | obj_id | attribute | value |
 | -- | -- | -- | -- |
 | 1 | 101 | action | create |
@@ -12,7 +12,7 @@ Please remember not to use the model of EAV (Entity-Attribute-Value) below for q
 | 4 | 701 | email | abc@mail.com |
 | 5 | 701 | first name | Joe |
 
-However, the following table is not EAV
+However, the following table using the flat model is not EAV
 | id | employee_id | year | month | leave_days |
 | -- | -- | -- | -- | -- |
 | 1 | 101 | 2015 | 1 | 0 |
@@ -21,7 +21,7 @@ However, the following table is not EAV
 | 4 | 102 | 2015 | 2 | 1 |
 | 5 | 102 | 2015 | 3 | 0 |
 
-and it has advantages over the table with splitting attributes below, even though we can use "union" or "unpivot" to transform data like the above
+and it has advantages over the table with splitting attributes below, even though we can use "union" or "unpivot" to transform data into one of the above
 | id | employee_id | year | jan | feb | march | april ... |
 | -- | -- | -- | -- | -- | -- | -- |
 | 1 | 101 | 2015 | 0 | 0.5 |  |  |
