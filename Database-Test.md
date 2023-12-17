@@ -106,6 +106,7 @@ spring.jpa.show-sql=true
 3. Catch exception locally using try/catch 
 
 ### Test Data Generation
+Test data should not contain any sensitive information. We can generate test data from the production data with [database security](database-security) procedures.
 
-Some privacy laws and regulations, such as PCI, HIPAA, etc, do not allow sensitive production data to be used for developing, testing and quality assurance. Data obfuscation is normally used on sensitive information, like customer names, telephone numbers, addresses, SSN, bidding price. Obfuscate or mask data is often to shuffle (change the order of digits/letters), redact and blank/null (###-##-1234 for SSN). Synthetic data can also be created to mock the production data, especially for initial development. How to ensure data integrity, including table relationship, functional and technical data consistency, is a big challenge for test data generation.
+Synthetic data can also be created to mock the production data, especially for initial development. How to ensure data integrity, including table relationship, functional and technical data consistency, is a big challenge for test data generation.
 
