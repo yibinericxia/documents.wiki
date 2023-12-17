@@ -1,6 +1,8 @@
+Privacy laws and regulations, such as PCI, HIPAA, etc, do not allow sensitive information to be exposed to the outside world, even to be used for internal developing, testing and quality assurance. Data obfuscation including redaction and masking, is normally applied to those data, like customer names, telephone numbers, addresses, SSN, bidding price. 
+
 ### Data Striping/Nulling Out
 
-Data appears null 
+Data appears blank/null, for example, ###-##-1234 for SSN.
 
 ### Data Obfuscation
 
