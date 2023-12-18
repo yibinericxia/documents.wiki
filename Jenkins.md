@@ -3,7 +3,7 @@
 ### Security
 Group Jenkins projects into their dedicated folders so that the access to them can be granted to the related individuals only.
 
-Do not grant permissions to the groups of authenticated, authenticated users, etc. Always use individuals for user security settings via configuration.
+Do not grant permissions to the groups of anonymous, authenticated, authenticated users, etc. Always use individuals for user security settings via configuration.
 
 ## Jenkinsfile
 
