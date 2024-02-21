@@ -1,4 +1,6 @@
-Privacy laws and regulations, such as PCI, HIPAA, etc, do not allow sensitive information to be exposed to the outside world, even to be used for internal developing, testing and quality assurance. Data obfuscation including redaction and masking, is normally applied to those data, like customer names, telephone numbers, addresses, SSN, bidding price. 
+Privacy laws and regulations, such as PCI, HIPAA, etc, do not allow sensitive information to be exposed to the outside world, even to be used for internal developing, testing and quality assurance. Those sensitive information should be stored in its own table with proper access control, and only the dedicated services should connect to the data and provide APIs with proper security. For developing these dedicated services, data obfuscation is also needed as well as testing.
+
+Data obfuscation including redaction and masking, is normally applied to those data, like customer names, telephone numbers, addresses, SSN, bidding price. 
 
 ### Data Striping/Nulling Out
 
