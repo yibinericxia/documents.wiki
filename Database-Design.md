@@ -1,7 +1,7 @@
 ## Relational Database
 
 ### Data Modeling & Schema/Table Design
-How to model the real world and map UX design logically and smoothly with data entities and relations/constraints requires experiences. Do not pile up different data types constrained differently into a single table just for easy lookup, and implement those constraint checks in applications. Analyze and normalize the data representation and relationship first (especially many-to-many) using ER diagram, and evaluate efforts on how to control/manipulate data (also with SQL script for updating, importing and exporting). Data integration constraint rules should stay inside database, not applications.
+How to model the real world and map UX design logically and smoothly with data entities and relations/constraints requires experiences. Do not pile up different data types which should be constrained differently into a single table just for easy lookup, and implement those constraint checks in applications. Analyze and normalize the data representation and relationship first (especially many-to-many) using ER diagram, and evaluate efforts on how to control/manipulate data (also with SQL script for updating, importing and exporting). Data integration constraint rules should stay inside database, not applications.
 
 Please remember not to use the model of EAV (Entity-Attribute-Value) below for quick solution as no constraints can be applied to those values since the its data type is forced into "varchar". Since the EAV model often put data and their metadata together, complex SQL queries are often needed to retrieve meaningful resources. 
 | id | obj_id | attribute | value |
