@@ -3,15 +3,29 @@
 ### Jackson libraries
 Use ObjectMapper and XmlMapper for JSON and XML data
 ```
-// JSON
+try {
+
+// JSON to Java Object
+InputStream inputStream = reponse.body().asInputStream();
 ObjectMapper jsonMapper = new ObjectMapper();
 jsonMapper.setSerializationInclusion(Include.NON_NULL);
-MyJavaObject myJavaObject = jsonMapper.readValue(inputStream, MyJavaObject.class);
+MyObject myJavaObject = jsonMapper.readValue(inputStream, MyObject.class);
+// JSON from Java Object
+File file = File.createTempFile(...);
+jsonMapper.writeValue(file, myObject);
 
-// XML
+// XML from Java Object
 XmlMapper xmlMapper = new XmlMapper();
 xmlMapper.setSerializationInclusion(Include.NON_EMPTY);
-String xmlString = xmlMapper.writeValueAsString(myJavaObject);
+String xmlString = xmlMapper.writeValueAsString(myObject);
+File file = new File(...);
+xmlMapper.writeValue(file, myObject);
+// XML to Java Object
+MyObject myObject = xmlMapper.readValue(xmlString, MyObject.class);
+
+} catch (...) {
+...
+}
 ```
 
 ### JAXB (Java Architecture for XML Binding) for XML 
@@ -21,8 +35,8 @@ Powerful library to bind XML data to Java objects
 2. easy marshalling Java objects to XML and unmarshalling XML to Java objects
 
 ```
-// marshal MyJavaObject4XmlData to XML header
-JAXBContext context = JAXBContext.newInstance(MyJavaObject4XmlData.calss);
+// marshal Java object to XML header
+JAXBContext context = JAXBContext.newInstance(MyObject.calss);
 Marshaller marshaller = context.createMarchaller();
 marshaller.setProbperty(Marchaller.JAXB_FREGMENT, true);
 JAXBElement header = new JAXBElement(...);
@@ -32,5 +46,5 @@ marshaller.marshal(header, writer);
 
 // 
 Unmarshaller unmarshaller = context.createUnmarshaller();
-MyJavaObject4XmlData = unmarshaller.unmarshal(inputStream);
+MyObject = unmarshaller.unmarshal(inputStream);
 ```
