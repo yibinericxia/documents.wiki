@@ -22,7 +22,6 @@
 * [Message Queue](message-queue)
 * [Event Streaming](event-streaming)
 * [Batch Processing](batch-processing)
-* [JSON & XML Data Processing](json-xml-data-processing)
 
 ### API Gateway
 * [Overview](api-gateway-overview)
