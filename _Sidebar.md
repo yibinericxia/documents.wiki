@@ -5,7 +5,8 @@
 * [Test](frontend-test)
 
 ### Microservice
-* [API](microservice-api)
+* [REST API](microservice-rest-api)
+* [SOAP API](microservice-soap-api)
 * [Security](microservice-security)
 * [Test](microservice-test)
 * [Deployment](microservice-deployment)
