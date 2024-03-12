@@ -24,6 +24,34 @@ Data formats
 * PHP
 * Text
 
+### JSON & XML data via Jackson libraries
+Use ObjectMapper and XmlMapper for JSON and XML data
+```
+try {
+
+// JSON to Java Object
+InputStream inputStream = reponse.body().asInputStream();
+ObjectMapper jsonMapper = new ObjectMapper();
+jsonMapper.setSerializationInclusion(Include.NON_NULL);
+MyObject myJavaObject = jsonMapper.readValue(inputStream, MyObject.class);
+// JSON from Java Object
+File file = File.createTempFile(...);
+jsonMapper.writeValue(file, myObject);
+
+// XML from Java Object
+XmlMapper xmlMapper = new XmlMapper();
+xmlMapper.setSerializationInclusion(Include.NON_EMPTY);
+String xmlString = xmlMapper.writeValueAsString(myObject);
+File file = new File(...);
+xmlMapper.writeValue(file, myObject);
+// XML to Java Object
+MyObject myObject = xmlMapper.readValue(xmlString, MyObject.class);
+
+} catch (...) {
+...
+}
+```
+
 ### Security & Monitoring
 Use Authorization via the following ways:
 * Bearer Token
