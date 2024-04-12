@@ -10,4 +10,7 @@ Pay attentions to the following areas
 * CI/CD
 * Logs
 > No sensitive data, such as customer emails, IP addresses, telephone or credit card numbers, and other credentials, in log files
-* SaaS applications for data analytics
+* Data analytics
+* Data Move
+> Discover all the data and their flow, including less secured data store for dev, shadow data and even abandoned data stores. Do not share any data unless necessary.
+
