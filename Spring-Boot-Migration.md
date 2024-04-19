@@ -62,6 +62,8 @@ Map<String, Object> errorAttributeMap = errorAttributes.getErrorAttributes(webRe
 ### Migration from 2.x to 3.x
 Please check your spring boot version and upgrade it to the 2.7.x first before migrating it to 3.x. 
 
+Depending on the spring boot version of 3.x.x, you may need to use Java 17/21 and replace some packages like sleuth with Micrometer.
+
 ### Hibernate from 4.x to 5.x
 SequenceGenerator needs to be placed by SequenceStyleGenerator (normally the default allocation size is 50)
 ```
