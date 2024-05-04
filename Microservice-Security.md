@@ -16,3 +16,5 @@ Pay attentions to the following areas
 * Data Move
 > Discover all the data and their flow, including less secured data store for dev, shadow data and even abandoned data stores. Do not share any data. Use proper IAM configuration and access control so users who need data can retrieve instead of asking for data sharing.
 
+### References
+* https://owasp.org/www-project-api-security/
