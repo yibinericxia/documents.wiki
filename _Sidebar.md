@@ -7,7 +7,9 @@
 ### Microservice
 * [REST API](microservice-rest-api)
 * [SOAP API](microservice-soap-api)
+* [GraphQL API](microservice-graphql-api)
 * [Security](microservice-security)
+* [Mock Service](microservice-mock-service)
 * [Test](microservice-test)
 * [Deployment](microservice-deployment)
 
