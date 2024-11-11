@@ -1,18 +1,14 @@
 ### Microservices
 
+
 ### APIs
 There are three types of APIs:
-* REST
+* [REST](microservice-rest-api)
 
-Please see details [here](microservice-rest-api)
+* [SOUP](microservice-soup-api)
 
-* SOUP
+* [GraphQL](microservice-graphql-api)
 
-Please see details [here](microservice-soup-api)
-
-* GraphQL
-
-Please see details [here](microservice-graphql-api)
 
 ### References
 * https://aws.amazon.com/compare/the-difference-between-soap-rest/
