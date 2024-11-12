@@ -60,7 +60,7 @@
 
 ### Security
 * [Overview](security-overview)
-* [Dependency Upgrade](dependency-upgrade)
+* [Dependency Management](dependency-management)
 * [DoS](dos)
 * [XSS](xss)
 * [CSRF](csrf)
