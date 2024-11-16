@@ -10,11 +10,12 @@ There are 3 main processing approaches: message queue, steaming processing and b
 
 [Batch job processing](batch-processing) does not necessarily requires real-time or near real-time processing. Batch jobs could be done in the scheduling fashion with data collected over time. The job processing could take time due to huge data or complex data analysis. The Spring Batch is a good example.
 
-### History
+### Popular approaches
 
-* 1998: [JMS](java-message-service)
-* 2003: ActiveMQ
-* 2006: RabbitMQ
-* 2010: Kafka
-* 2011: 
-* 2012: Pulsar
+Besides the offers from big 3 ([AWS SQS](https://aws.amazon.com/sqs/), [Microsoft Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/), [Google Cloud Pub/Sub](https://cloud.google.com/pubsub/docs/overview), the following is the list of popular free approaches:
+* [JMS](java-message-service)
+* [ActiveMQ](https://activemq.apache.org/)
+* [RabbitMQ](https://www.rabbitmq.com/docs)
+* [Kafka](https://kafka.apache.org/documentation/)
+* [Redis](https://redis.io/docs/latest/develop/interact/pubsub/)
+* [Pulsar](https://pulsar.apache.org/docs/)
