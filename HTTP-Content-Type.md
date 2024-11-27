@@ -3,6 +3,9 @@
 ### Popular application associated types
 * application/json
 * application/javascript
+* application/x-www-form-urlencoded
+> The URL encoded form transfers the key and value pairs in the body into key=value concatenated with '&', like key1=value1&key2=value2 (the space is replaced by '+').
+
 * application/xhtml+xml
 * application/xml
 * application/pdf
@@ -19,6 +22,8 @@
 ### Popular Multipart associated types
 * multipart/alternative
 * multipart/form-data
+> Usually for file upload via form
+
 * multipart/mixed
 
 ### Popular image associated types
