@@ -2,10 +2,10 @@
 
 The most popular frontend frameworks are listed below:
 
-### [React](/frontend-react)
+### [React](frontend-react)
 
-### Angular
+### [Angular](frontend-angular)
 
-### VueJS
+### [VueJS](frontend-vue)
 
-### Vite
+### [Vite](frontend-vite)
