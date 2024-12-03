@@ -47,6 +47,8 @@
 
 * 417: Expectation Failed (for the server cannot meet the expectation set in HTTP request header Expect, for example, Expect: 100-continue with too large file)
 
+* 422: Unprocessable Entity (the server understands the content type (see 415), and the syntax of the request entity (see 400), but was unable to process the contained body)
+
 ### 5xx: server error
 
 * 500: Internal Server Error
