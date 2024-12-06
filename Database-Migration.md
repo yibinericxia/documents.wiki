@@ -9,6 +9,7 @@
 > * sequence.nextval -> nextval('sequence') and its type: BigDecimal -> BigInteger
 > * rownum -> limit or others
 > * trunc(date) -> date_trunc('day', date)
+> * listagg() -> string_agg(), or array_to_string() with array_agg()
 > * sysdate -> current_date/current_timestamp/now()
 > * merge -> insert on conflict
 > * PL/SQL -> PL/pgSQL
@@ -33,8 +34,3 @@
 > Oracle will do automatic conversion of datatype when it makes sense, for example when sql statement expects a number but gets a string. This implicit data conversion will impact the performance as the index on the column of conversion will not be used and performance could be hit badly, particularly in PL/SQL procedure.
 
 > Postgres treats SQL as a type language strongly and takes the automatic conversion more seriously, so changes for correct datatype usage will be needed if the above scenario happens in database migration.
-
-### Postgres to Oracle
-
-* SQL
-> The function array_to_string() or string_agg() can be replaced with listagg() which was introduced in Oracle 11g.
