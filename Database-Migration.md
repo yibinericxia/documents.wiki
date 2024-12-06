@@ -34,3 +34,7 @@
 
 > Postgres treats SQL as a type language strongly and takes the automatic conversion more seriously, so changes for correct datatype usage will be needed if the above scenario happens in database migration.
 
+### Postgres to Oracle
+
+* SQL
+> The function array_to_string() or string_agg() can be replaced with listagg() which was introduced in Oracle 11g.
