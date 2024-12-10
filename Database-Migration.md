@@ -34,3 +34,6 @@
 > Oracle will do automatic conversion of datatype when it makes sense, for example when sql statement expects a number but gets a string. This implicit data conversion will impact the performance as the index on the column of conversion will not be used and performance could be hit badly, particularly in PL/SQL procedure.
 
 > Postgres treats SQL as a type language strongly and takes the automatic conversion more seriously, so changes for correct datatype usage will be needed if the above scenario happens in database migration.
+
+### References:
+* https://www.enterprisedb.com/blog/the-complete-oracle-to-postgresql-migration-guide-tutorial-move-convert-database-oracle-alternative
