@@ -19,7 +19,7 @@ We could use in-memory database, such as H2 database for Java projects, for inte
 
 ### End-to-end Test
 
-Please see [E2E](end-to-end-testing) for more details.
+Please see [E2E](e2e-testing) for more details.
 
 ### Test Coverage
 
