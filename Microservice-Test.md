@@ -11,7 +11,15 @@ tasks.withType(Test) {
 }
 ```
 
+We may apply the approach of mocking database for service tests in unit testing level. 
+
+### Integration Test
+
+We could use in-memory database, such as H2 database for Java projects, for integration testing, so developers could easily conduct testing at local. 
+
 ### End-to-end Test
+
+Please see [E2E](end-to-end-testing) for more details.
 
 ### Test Coverage
 
