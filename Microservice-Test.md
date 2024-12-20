@@ -1,6 +1,6 @@
 ### Unit Test
 
-For Spring Boot project, the JUnit package may be needed, such as the following in Gradle project
+For Spring Boot projects, the JUnit package may be needed, such as the following in Gradle project
 ```
 testCompile 'org.junit.jupiter:junit-jupiter:5.9.2'
 ```
@@ -10,6 +10,7 @@ tasks.withType(Test) {
    useJUnitPlatform()
 }
 ```
+For JavaScript/TypeScript projects, Jest testing framework can be helpful. To mock an object with partial properties, the @golevelup/ts-jest is very convenient.
 
 We may apply the approach of mocking database for service tests in unit testing level. 
 
@@ -100,4 +101,6 @@ Use Grafana to get prometheus metrics data, such as CPU and memory usage, bandwi
 If the service stops processing, the dump of stack trace from "kill -3" can be helpful for root cause analysis of a java application.
 
 ### References
+* https://jestjs.io/docs/getting-started
+* https://www.npmjs.com/package/@golevelup/ts-jest
 * https://grafana.com/
