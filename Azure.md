@@ -21,6 +21,20 @@ You can use topics to send/receive messages in publish/subscribe pattern. It del
 
 Azure recommends to use passwordless approach of DefaultAzureCredential instead of account access key to avoid key exposure. 
 
+## Azure Deployment Automation
+
+### Templates
+
+* ARM
+It is legacy template in JSON format
+
+* Bicep
+It is a new format which is simple and easy-to-maintain. During deployment, it will be transpiled into ARM template.
+
+* Migration from ARM to Bicep
+use bicep cli
+
+
 ## File Storage
 
 ## References
