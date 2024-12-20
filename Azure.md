@@ -26,9 +26,11 @@ Azure recommends to use passwordless approach of DefaultAzureCredential instead 
 ### Templates
 
 * ARM
+
 It is legacy template in JSON format
 
 * Bicep
+
 It is a new format which is simple and easy-to-maintain. During deployment, it will be transpiled into ARM template.
 
 * Migration from ARM to Bicep
