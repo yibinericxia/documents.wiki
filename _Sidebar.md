@@ -38,7 +38,8 @@
 * [Performance Testing](performance-testing)
 * [E2E Testing](e2e-testing)
 
-### CI/CD
+### DevSecOps
+* [Overview](devsecops-overview)
 * [Automation](automation)
 * [SCM](source-code-management)
 * [Maven](maven)
