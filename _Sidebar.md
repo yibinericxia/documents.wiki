@@ -62,6 +62,7 @@
 ### Security
 * [Overview](security-overview)
 * [Dependency Management](dependency-management)
+* [Vulnerabilities](vulnerabilities)
 * [DoS](dos)
 * [XSS](xss)
 * [CSRF](csrf)
