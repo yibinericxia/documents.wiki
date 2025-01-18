@@ -46,6 +46,7 @@
 * [Gradle](gradle)
 * [SonarQube](sonarqube)
 * [Jenkins](jenkins)
+* [GitHub Actions](github-actions)
 * [Flux](flux)
 * [Helm](helm)
 * [Kubernetes](kubernetes)
