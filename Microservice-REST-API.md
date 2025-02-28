@@ -12,8 +12,9 @@ There are two popular API specifications: 1) [OpenAPI Specification](https://www
 
 ### Paths and Operation Methods
 1. No verbs in the path. Use plurals and kebab-case in static path for resource collection. Use lowerCamel for path/query parameters for unique resource. For example, /static-paths/files?maxSize=123456&includeHidden=true.
-2. Use HTTP methods for resource operations. Strictly follow Idempotent policy on GET, PUT, PATCH, DELETE. GET is read-only and cache-save without request body (the response body should be [] with 200 status code for resource collection). No request body for DELETE as well. Use 201 status code for POST which should return the response body with the format via [Content-Type](http-content-type) header.
-3. Pay attention to the difference between POST (non-idempotent) and PUT (idempotent). See the [link](https://restfulapi.net/rest-put-vs-post) for details.
+2. Use path parameter for identifying specific resource and improving readability. Use query parameter for query function modification, such as filtering, sorting, paginating, etc.
+3. Use HTTP methods for resource operations. Strictly follow Idempotent policy on GET, PUT, PATCH, DELETE. GET is read-only and cache-save without request body (the response body should be [] with 200 status code for resource collection). No request body for DELETE as well. Use 201 status code for POST which should return the response body with the format via [Content-Type](http-content-type) header.
+4. Pay attention to the difference between POST (non-idempotent) and PUT (idempotent). See the [link](https://restfulapi.net/rest-put-vs-post) for details.
 
 ### data-centered
 Data formats
