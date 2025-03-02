@@ -18,7 +18,8 @@
 
 ### Database
 * [Overview](database-overview)
-* [Design](database-design)
+* [Relational Database Design](relational-database-design)
+* [NoSQL Database Design](nosql-database-design)
 * [Security](database-security)
 * [Test](database-test)
 
