@@ -8,6 +8,6 @@
 
 ### H2
 
-## NO-SQL
+## NoSQL
 
 ### MongoDB
