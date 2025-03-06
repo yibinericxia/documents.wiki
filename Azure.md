@@ -1,5 +1,14 @@
 ## Intro
 
+## Azure AD (Entra ID)
+
+Azure Active Directory, now named as Entra Id, is the cloud-based identity and access management service.
+
+### SSO
+
+<img width="603" alt="image" src="https://github.com/user-attachments/assets/cc20024d-1473-43cf-9887-9704619bede8" />
+
+
 ## Azure Service Bus
 
 ### Queues
