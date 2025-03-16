@@ -36,7 +36,7 @@
 * [Kong Gateway](kong-gateway)
 
 ### Automation & Testing
-* OpenAPI Spec and Client Automation
+* [OpenAPI Automation](openapi-automation)
 * [Performance Testing](performance-testing)
 * [E2E Testing](e2e-testing)
 
