@@ -35,7 +35,8 @@
 * [Nginx APIM](nginx-apim)
 * [Kong Gateway](kong-gateway)
 
-### Test and its Automation
+### Automation & Testing
+* OpenAPI Spec and Client Automation
 * [Performance Testing](performance-testing)
 * [E2E Testing](e2e-testing)
 
