@@ -75,7 +75,7 @@ Web API should use POST instead of GET for sensitive data to avoid caching, stor
 
 ### OpenAPI v3
 
-Use GitHub Actions to automatically generate JSON schemas and OpenAPI documentation, as well as test runs for code coverages and analysis metrics. See [Flows](flows) for more details.
+Use GitHub Actions to automatically generate JSON schemas and OpenAPI documentation, as well as test runs for code coverages and analysis metrics. See [OpenAPI Automation](openapi-automation) and [Flows](flows) for more details.
 
 ### API Linting
 
