@@ -5,8 +5,11 @@ Its specification can be of JSON or YAML.
 ### Version 3.0
 
 * Metadata
+
 ** info
+
 ** servers
+
 ** externalDocs
 
 * paths
