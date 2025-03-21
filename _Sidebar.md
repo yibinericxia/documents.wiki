@@ -86,8 +86,9 @@
 * [Database Migration](database-migration)
 * [Migration to Microservice](microservice-migration)
 * [Spring Boot Migration](spring-boot-migration)
-* [WordPress Migration](wordpress-migration)
 * [Language Migration](language-migration)
+* [WebLogic to Kubernetes](weblogic-migration)
+* [WordPress Migration](wordpress-migration)
 
 **Others**
 * [SAFe](scaled-agile-framework)
