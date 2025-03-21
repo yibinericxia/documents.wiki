@@ -22,6 +22,7 @@
 * [NoSQL Database Design](nosql-database-design)
 * [Security](database-security)
 * [Test](database-test)
+* [Refresh](database-refresh)
 
 ### Data Transfer and Processing
 * [Overview](data-transfer-and-processing-overview)
