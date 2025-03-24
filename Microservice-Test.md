@@ -95,6 +95,13 @@ The metrics report is in target/site/jacoco/index.html.
 
 ### Performance
 
+Use Apache Bench (ab) to send 20 request & concurrency of 10 (with the payload file input.json via POST)
+```
+ab -n 20 -c 10 [-p input.json] endpoint
+```
+
+Use JMeter for more realistic and accurate testing.
+
 Use Grafana to get prometheus metrics data, such as CPU and memory usage, bandwidth, network, etc, to see if horizontal and/or vertical scale needed for performance issue.
 
 ### Debugging
