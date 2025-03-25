@@ -49,6 +49,8 @@
 
 * 422: Unprocessable Entity (the server understands the content type (see 415), and the syntax of the request entity (see 400), but was unable to process the contained body)
 
+* 499: Client Closed Request (the connection closed by the client, such as browser or proxy, before the server delivers response, might due to client side timeout)
+
 ### 5xx: server error
 
 * 500: Internal Server Error
