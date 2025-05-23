@@ -16,6 +16,10 @@ The branching is based on JIRA type and has its own environment for consideratio
 
 ### Github
 
+Markdown with Mermaid
+- Markdown .md file under root or/and each component directory
+- Mermaid is a JavaScript tool which creates different diagrams dynamically in the browser.
+
 Github Copilot
 
 References:
