@@ -5,6 +5,9 @@ BDD
 
 ### Cypress
 
+### Mockoon
+- Mock APIs for local testing
+
 ### Playwright
 e2e testing
 
@@ -19,4 +22,5 @@ Text comparison
 ### References
 * https://docs.cypress.io/
 * https://www.selenium.dev/documentation/
+* https://mockoon.com/docs/latest/about/
 * https://playwright.dev/docs/intro
