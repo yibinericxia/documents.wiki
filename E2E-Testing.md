@@ -21,5 +21,4 @@ Please refer [playwright](https://github.com/yibinericxia/documents/wiki/Fronten
 
 -----
 ### References
-* https://mockoon.com/docs/latest/about/
 * https://www.postman.com/api-platform/api-testing/
