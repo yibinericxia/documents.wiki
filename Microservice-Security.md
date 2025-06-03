@@ -18,7 +18,7 @@ Pay attentions to the following areas
 
 ### Spring project Security
 
-Consider to use SecurityFilterChain for API-only services, as WebMvcConfigurer is for mull MVC security configuration with the form-based login, session management, rendering views, etc. SecurityFilterChain allows you to configure only for stateless authentications like JWT or API keys without session management.
+Consider to use SecurityFilterChain alone for API-only services, as WebMvcConfigurer is for the full MVC configuration with the form-based login, session management, rendering views, etc. SecurityFilterChain allows you to configure only for stateless authentications like JWT or API keys without session management.
 
 ### References
 * https://owasp.org/www-project-api-security/
