@@ -1,6 +1,12 @@
-### Unit Test
+## Unit Test
 
-For Spring Boot projects, the JUnit package may be needed, such as the following in Gradle project
+### Java (Spring Boot)
+
+For specific layer tests, we just need to use SpringExtension annotated with @ExtendWith(SpringExtension.class) for JUnit 5 or SpringRunner annotated with @RunWith(SpringRunner.class) for JUnit 4. They integrate Spring’s TestContext Framework including JPA and web-related components @DataJpaTest & @WebMvcTest) for transaction and dependency injection management. 
+
+If we need the full Spring application context for integration tests, we should use @SpringBootTest which includes all the beans, configurations, and application embedded servers like Tomcat, Jetty, etc. We can fine-tune its configuration via webEnvironment and properties, combined with @ActiveProfiles if needed. @SpringBootTest includes SpringExtension after Spring Boot 2.2.0 
+
+To use JUnit 5 package in Gradle project
 ```
 testCompile 'org.junit.jupiter:junit-jupiter:5.9.2'
 ```
@@ -10,19 +16,22 @@ tasks.withType(Test) {
    useJUnitPlatform()
 }
 ```
+
+### JavaScript/TypeScript
+
 For JavaScript/TypeScript projects, Jest testing framework can be helpful. To mock an object with partial properties, the @golevelup/ts-jest is very convenient.
 
 We may apply the approach of mocking database for service tests in unit testing level. 
 
-### Integration Test
+## Integration Test
 
 We could use in-memory database, such as H2 database for Java projects, for integration testing, so developers could easily conduct testing at local. 
 
-### End-to-end Test
+## End-to-end Test
 
 Please see [E2E](e2e-testing) for more details.
 
-### Test Coverage
+## Test Coverage
 
 SonarQube & JaCoCo are common tools for Java projects and some related properties can be defined in the CI/CD property file or pom.xml for a maven project as below:
 ```
@@ -93,7 +102,7 @@ and plugins can be defined as follows:
 ```
 The metrics report is in target/site/jacoco/index.html.
 
-### Performance
+## Performance
 
 Use Apache Bench (ab) to send 20 request & concurrency of 10 (with the payload file input.json via POST)
 ```
@@ -104,7 +113,7 @@ Use JMeter for more realistic and accurate testing.
 
 Use Grafana to get prometheus metrics data, such as CPU and memory usage, bandwidth, network, etc, to see if horizontal and/or vertical scale needed for performance issue.
 
-### Debugging
+## Debugging
 If the service stops processing, the dump of stack trace from "kill -3" can be helpful for root cause analysis of a java application.
 
 ### References
