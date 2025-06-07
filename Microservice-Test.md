@@ -4,7 +4,7 @@
 
 Use @ExtendWith(MockitoExtension.class) in the Mockito library to Mock components in lower layer for fast light-weighted unit testing
 
-For specific layer tests, we just need to use SpringExtension annotated with @ExtendWith(SpringExtension.class) for JUnit 5 or SpringRunner annotated with @RunWith(SpringRunner.class) for JUnit 4. They integrate Spring’s TestContext Framework including JPA and web-related components @DataJpaTest & @WebMvcTest) for transaction and dependency injection management. 
+We can use SpringExtension (for JUnit 5) annotated with @ExtendWith(SpringExtension.class) or SpringRunner (for JUnit 4) annotated with @RunWith(SpringRunner.class) to integrate Spring’s TestContext Framework including JPA and web-related components (@DataJpaTest & @WebMvcTest) for transaction and dependency injection management. 
 
 If we need the full Spring application context for integration tests, we should use @SpringBootTest which includes all the beans, configurations, and application embedded servers like Tomcat, Jetty, etc. We can fine-tune its configuration via webEnvironment and properties, combined with @ActiveProfiles if needed. @SpringBootTest includes SpringExtension after Spring Boot 2.2.0 
 
