@@ -12,10 +12,11 @@ Use sonar.exclusions
 Use //NOSONAR at the end of the line
 -Do not use it unless you really disagree with SonarQube reports and add reasons after it.
 
-Use @SuppressWarnings("rule-identifier")
-- get the rule identifier from the violation link in SonarQube UI
+Use @SuppressWarnings("$ruleKey")
+- get the $ruleKey from the violation link in SonarQube UI, such as java:S1068 as shown below.
 
 Use sonar-project.properties
+- get the ruleKey from the violation link in SonarQube UI
 ```
 sonar.issue.ignore.multicriteria=e1
 
