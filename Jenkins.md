@@ -114,6 +114,8 @@ pipeline {
 }
 ```
 
+Use try () catch() finally () in scripted pipeline if failure and cleanup need to be handled.
+
 ## Plugins
 ### Common Plugins
 * Git
