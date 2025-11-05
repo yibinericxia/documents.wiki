@@ -87,7 +87,7 @@
 ### Files
 * [CSV and Excel](csv-and-excel-file)
 * [json](json-file)
-* [xml](xml-file)
+* [xml and xsd](xml-and-xsd-file)
 * [yaml](yaml-file)
 
 ### Migration
