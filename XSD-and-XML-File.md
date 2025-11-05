@@ -4,7 +4,7 @@ XSD (XML Schema Definition) defines the structure and content of XML documents a
 
 ### Example
 ```
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
 
 <xs:element name="notification">
@@ -27,10 +27,12 @@ XML (Extensible Markup Language) defines a set of rules for encoding documents, 
 
 ### Example
 ```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
 <notification>
   <to>customer-dl</to>
   <from>support-team</from>
-  <subject>Notification</subject>
+  <subject>Order Notification</subject>
   <body>Your order received</body>
 </notification>
 ```
