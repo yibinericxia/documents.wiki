@@ -16,7 +16,9 @@ There are two popular API specifications: 1) [OpenAPI Specification](https://www
 3. Use HTTP methods for resource operations. Strictly follow Idempotent policy on GET, PUT, PATCH, DELETE. GET is read-only and cache-save without request body (the response body should be [] with 200 status code for resource collection). No request body for DELETE as well. Use 201 status code for POST which should return the response body with the format via [Content-Type](http-content-type) header.
 4. Pay attention to the difference between POST (non-idempotent) and PUT (idempotent). See the [link](https://restfulapi.net/rest-put-vs-post) for details.
 
-### data-centered
+### Data-centered
+Consider data in groups used by all the flows in various scenarios, such as UI in client-server tradition or system to system in automation fashion. API first requires logic designs implemented in the backend which should not be limited to UI. In the system-to-system flow, the UI might be for internal use only.
+
 Data formats
 * JSON
 * XML
