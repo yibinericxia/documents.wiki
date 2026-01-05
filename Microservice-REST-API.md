@@ -17,7 +17,7 @@ There are two popular API specifications: 1) [OpenAPI Specification](https://www
 4. Pay attention to the difference between POST (non-idempotent) and PUT (idempotent). See the [link](https://restfulapi.net/rest-put-vs-post) for details.
 
 ### Data-centered
-Consider data in groups used by all the flows in various scenarios, such as UI in client-server tradition or system to system in automation fashion. API first requires logic designs implemented in the backend which should not be limited to UI. In the system-to-system flow, the UI might be for internal use only.
+Consider data in groups used by all the flows in various scenarios, such as UI in client-server tradition or system to system in automation fashion. API first requires logic designs implemented in the backend which should not be limited to UI. In the system-to-system flow, the UI might be for internal use only without facing any clients.
 
 Data formats
 * JSON
