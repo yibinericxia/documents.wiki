@@ -89,6 +89,7 @@
 * [json](json-file)
 * [xsd and xml](xsd-and-xml-file)
 * [yaml](yaml-file)
+* [transfer](file-transfer)
 
 ### Migration
 * [Database Migration](database-migration)
