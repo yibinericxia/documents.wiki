@@ -5,13 +5,17 @@
 Filezilla a free and open-source, cross-platform FTP application.
 
 sftp commands for mac/linux users:
-- connect via ssh key
+- connect via ssh key or password
 ```
-sftp -i <key-file> <username>@<public-ip>
+user$ sftp -i <key-file> <username>@<public-ip>
+user$ sftp <username>@<public-ip>
 ```
-- connect via password
+- operations after connecting
 ```
-sftp <username>@<public-ip>
+sftp> ls -l
+sftp> cd remote/path
+sftp> get remote/path/to/file [local/download/path]
+sftp> put local/upload/path/to/file [remote/path]
 ```
 
 scp historically use legacy RCP protocol over SSH, now uses SFTP for more security and flexibility.
