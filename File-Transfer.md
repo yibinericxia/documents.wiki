@@ -10,9 +10,9 @@ sftp commands for mac/linux users:
 user$ sftp -i <key-file> <username>@<public-ip>
 user$ sftp <username>@<public-ip>
 ```
-- operations after connecting
+- operations after connecting the remote SFTP server
 ```
-sftp> ls -l
+sftp> ls -l remote/path/*
 sftp> cd remote/path
 sftp> get remote/path/to/file [local/download/path]
 sftp> put local/upload/path/to/file [remote/path]
