@@ -37,6 +37,13 @@ The global or user configuration and credentials should be kept in the settings.
 
 The server id in settings.xml should match the id of the repository in the pom.xml. The active profile in settings.xml overrides any equivalent profile values (with the same id) in a pom.xml or profiles.xml
 
+#### Package upgrade
+
+unzip the .jar ball and search for the package version for upgrade
+```
+unzip -l target/your-service.jar | grep your-package
+```
+
 #### References
 
 * https://maven.apache.org/
