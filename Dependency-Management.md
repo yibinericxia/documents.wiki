@@ -2,16 +2,18 @@
 
 The file pom.xml contains dependencies and their management info. It needs cleanup periodically, such as removing unused packages due to code change, or replacing the obsolete one which has no updates, or update to use the latest version if the package is actively supported.
 
-### Package Replacement
+### Package Update
 
-### Package Version Upgrade
+#### Package Replacement
 
-unzip the .jar ball and search for the package version for upgrade
+#### Version Upgrade
+
+unzip the .jar ball and search for the package version
 ```
 unzip -l target/your-service.jar | grep your-package
 ```
 
-If a transitive package containing vulnerabilities, consider to use block to update its version, or exclude in the direct dependency if not used like the following:
+If a transitive package containing vulnerabilities, consider to use <dependencyManagement> block to update its version, or exclude it in the direct dependency if not used like the following:
 ```
 <dependency>
   <groupId>abcdef</groupId>
