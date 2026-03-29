@@ -7,8 +7,10 @@ The file pom.xml contains dependencies and their management info. It needs clean
 ### Package Version Upgrade
 
 unzip the .jar ball and search for the package version for upgrade
-
+```
 unzip -l target/your-service.jar | grep your-package
+```
+
 If a transitive package containing vulnerabilities, consider to use block to update its version, or exclude in the direct dependency if not used like the following:
 ```
 <dependency>
