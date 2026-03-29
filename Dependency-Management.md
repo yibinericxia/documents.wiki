@@ -13,7 +13,7 @@ unzip the .jar ball and search for the package version
 unzip -l target/your-service.jar | grep your-package
 ```
 
-If a transitive package containing vulnerabilities, consider to use "<dependencyManagement>" block to update its version, or exclude it in the direct dependency if not used like the following:
+If a transitive package containing vulnerabilities, consider to use \<dependencyManagement\> block to update its version, or exclude it in the direct dependency if not used like the following:
 ```
 <dependency>
   <groupId>abcdef</groupId>
