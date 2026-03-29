@@ -37,30 +37,6 @@ The global or user configuration and credentials should be kept in the settings.
 
 The server id in settings.xml should match the id of the repository in the pom.xml. The active profile in settings.xml overrides any equivalent profile values (with the same id) in a pom.xml or profiles.xml
 
-#### Package upgrade
-
-unzip the .jar ball and search for the package version for upgrade
-```
-unzip -l target/your-service.jar | grep your-package
-```
-
-If a transitive package containing vulnerabilities, consider to use <dependencyManagement> block to update its version, or exclude in the direct dependency if not used like the following:
-```
-<dependency>
-  <groupId>abcdef</groupId>
-  <artifactId>uvwxyz</artifactId>
-  <version>x.x.x</version>
-  <exclusions>
-    <exclusion>
-      <groupId>abc</groupId>
-      <artifactId>xyz</artifactId>
-    </exclusion>
-  </exclusions>
-</dependency>
-```
-
-If the direct dependent package is a fat jar which the above standard exclusion won't work, you may consider to find its replacement, or use maven-shade-plugin with filters to exclude it during the package phase.
-
 #### References
 
 * https://maven.apache.org/
