@@ -24,6 +24,20 @@ also be affected by the nature of business services, such as performance, I/O, e
 * NodeJS: I/O intensive application services (no multi-threading)
 * Java/Spring: CPU intensive application services
 
+### Distributed System and Thread Safe
+
+#### Distributed System
+
+* Jave based
+
+Use @Scheduled and @SchedulerLock for distributed scheduled job execution so that only one of multiple application instances can run the job.
+
+#### Thread Safe
+
+* Jave based
+
+Use Atomic variables than synchronized keyword as lock for performance so the counter or status can be thread safe.
+
 ## Cloud Infrastructure
 
 ### Ingress Controller for Kubernetes
