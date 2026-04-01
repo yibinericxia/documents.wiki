@@ -92,6 +92,7 @@
 * [transfer](file-transfer)
 
 ### Migration
+* [Authentication Migration](authentication-migration)
 * [Database Migration](database-migration)
 * [Migration to Microservice](microservice-migration)
 * [Spring Boot Migration](spring-boot-migration)
