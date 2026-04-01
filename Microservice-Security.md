@@ -16,9 +16,14 @@ Pay attentions to the following areas
 * Data Move
 > Discover all the data and their flow, including less secured data store for dev, shadow data and even abandoned data stores. Do not share any data. Use proper IAM configuration and access control so users who need data can retrieve instead of asking for data sharing.
 
+### Authentication
+
+[Authentication Migration](authentication_migration)
+
+
 ### Spring project Security
 
-Consider to use SecurityFilterChain alone for API-only services, as WebMvcConfigurer is for the full MVC configuration with the form-based login, session management, rendering views, etc. SecurityFilterChain allows you to configure only for stateless authentications like JWT or API keys without session management.
+Consider to use SecurityFilterChain alone for API-only services, as WebMvcConfigurer is for the full MVC configuration with the form-based login, session management, rendering views, etc. SecurityFilterChain allows you to configure only for stateless authentications like JWT without session management.
 
 ### References
 * https://owasp.org/www-project-api-security/
