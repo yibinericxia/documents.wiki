@@ -24,6 +24,23 @@
 * multipart/form-data
 > Usually for file upload via form
 
+headers:
+```
+Content-Type: multipart/form-data; boundary="---boundary"
+```
+
+body:
+```
+---boundary
+Content-Disposition: form-data; name="remote-path"
+/remote/path/for/upload
+---boundary
+Content-Disposition: form-data; name="files"; filename="local/path1/to/filename1"
+---boundary
+Content-Disposition: form-data; name="files"; filename="local/path2/to/filename2"
+---boundary---
+```
+
 * multipart/mixed
 
 ### Popular image associated types
