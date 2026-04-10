@@ -100,7 +100,9 @@
 * [WebLogic to Kubernetes](weblogic-migration)
 * [WordPress Migration](wordpress-migration)
 
-**Others**
-* [SAFe](scaled-agile-framework)
+### HTTP
 * [HTTP Status Codes](http-status-codes)
 * [HTTP Content Type](http-content-type)
+
+**Others**
+* [SAFe](scaled-agile-framework)
