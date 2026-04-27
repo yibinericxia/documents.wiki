@@ -30,6 +30,12 @@ global definition to group endpoints
 
 * Code first
 
+### Tools
+
+* Redoc
+
+* Swagger UI
+
 ## OpenAPI Client
 
 ### Client Generation
