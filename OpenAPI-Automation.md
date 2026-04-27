@@ -32,9 +32,9 @@ global definition to group endpoints
 
 ### Tools
 
-* Redoc
+* [Redoc](https://redocly.com/docs/redoc)
 
-* Swagger UI
+* [Swagger UI](https://swagger.io/tools/swagger-ui/)
 
 ## OpenAPI Client
 
