@@ -28,6 +28,8 @@ global definition to group endpoints
 
 * Design first
 
+Design OpenAPI spec first, so some code generation tool can be used. If no code generation tool is used, it is recommended to map all components in the spec to code design with OpenAPI specific annotation, so it would be easier to generated the OpenAPI document from the code and compare it with the original design spec.
+
 * Code first
 
 ### Tools
