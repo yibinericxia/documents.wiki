@@ -25,9 +25,12 @@ For JavaScript/TypeScript projects, Jest testing framework can be helpful. To mo
 
 We may apply the approach of mocking database for service tests in unit testing level. 
 
+We can also use Sinon for unit testing, function/object spying & stubbing. It replaces or wraps specific functions in the code to track how they are called or to force them to return specific values.
+
+
 ## Integration Test
 
-We could use in-memory database, such as H2 database for Java projects, for integration testing, so developers could easily conduct testing at local. 
+We could use in-memory database, such as H2 database for Java projects and mongodb-memory-server for NodeJs project, for integration testing, so developers could easily conduct testing at local. 
 
 ## End-to-end Test
 
@@ -120,5 +123,6 @@ If the service stops processing, the dump of stack trace from "kill -3" can be h
 
 ### References
 * https://jestjs.io/docs/getting-started
+* https://sinonjs.org
 * https://www.npmjs.com/package/@golevelup/ts-jest
 * https://grafana.com/
