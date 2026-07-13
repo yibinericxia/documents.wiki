@@ -21,6 +21,7 @@
 * [Relational Database Design](relational-database-design)
 * [Postgres](postgres)
 * [NoSQL Database Design](nosql-database-design)
+* [Configuration](database-configuration)
 * [Security](database-security)
 * [Test](database-test)
 * [Refresh](database-refresh)
