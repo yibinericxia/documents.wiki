@@ -1,3 +1,5 @@
+## Queries
+
 ### Upsert
 
 Use the INSERT command with ON CONFLICT
@@ -8,3 +10,9 @@ VALUES
     (value3, value4)
 ON CONFLICT <target> <action>;
 ```
+
+## Debugging
+
+### Explain
+
+
