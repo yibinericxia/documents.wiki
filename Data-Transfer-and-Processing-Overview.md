@@ -1,3 +1,18 @@
+## Data Transfer
+
+### Scaling
+
+Scale Up
+- Scale up could start from adding RAM/storage/CPU to a chassis to installing a whole new server so the capacity can be increased vertically as needed within racks. 
+
+Scale Out
+- Scale out connects multiple compute nodes through a high-speed network to form a large-scale compute cluster horizontally. 
+
+Scake Across
+- Scale across is used to connect compute, storage and network resources further across multiple data center facilities.
+
+## Data Processing
+
 ### Overview
 
 Data processing is very common among the applications when data communication needs to happen in real-time or batch. Data can be in various format, such as short messages or event logs. Message Oriented Middleware (MOM) provides a solution via message broker. 
