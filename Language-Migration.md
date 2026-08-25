@@ -7,3 +7,6 @@ If you have your CI/CD pipelines built already, you can quickly test your change
 
 ### Migration to Java 21
 For Spring Boot projects to use Java 21, its version must be 3.x.x. And javax needs to be updated to jakarta and Apache HttpClient migration to 5.x could be needed as well.
+
+### Migration to Java 25
+For Spring Boot projects to use Java 25, its version must be 4.x.x.
