@@ -47,6 +47,7 @@
 * [Overview](devsecops-overview)
 * [Automation](automation)
 * [SCM](source-code-management)
+* [Package Management](package-management)
 * [Maven](maven)
 * [Gradle](gradle)
 * [SonarQube](sonarqube)
