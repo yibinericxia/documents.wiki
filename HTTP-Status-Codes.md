@@ -13,6 +13,8 @@
 
 * 204: No Content (the server has fulfilled the request successfully with no entity returned)
 
+* 207: Multi-Status (return a mixture of outcomes, such as partial success for batch and bulk endpoints)
+
 ### 3xx: redirect
 
 * 301: Moved Permanently (for GET / HEAD permanent redirect)
