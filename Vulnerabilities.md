@@ -2,7 +2,7 @@
 
 ### trivy
 
-Free and Open-source
+It is a free and Open-source solution. If you use Podman and face an error related to "docker-credential-desktop", you can delete the row in ~/.docker/config.json.
 
 * Scan
 ```
