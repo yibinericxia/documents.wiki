@@ -7,7 +7,7 @@ Free and Open-source
 * Scan
 ```
 trivy image your-image
-trivy fs --scanners vuln --include-dev-deps --format json
+trivy fs --scanners vuln [--include-dev-deps] [--format json] my-dir/
 ```
 
 ### wizcli
